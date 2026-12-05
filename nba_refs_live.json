@@ -1,76 +1,58 @@
 {
- "t": "2026-12-05T06:35+00:00",
+ "t": "2026-12-05T21:58+00:00",
  "games": [
   {
-   "away": "Philadelphia",
-   "home": "Atlanta",
+   "away": "Boston",
+   "home": "Detroit",
    "refs": [
-    "Tyler Ford",
-    "Kevin Cutler",
-    "CJ Washington"
+    "Curtis Blair",
+    "Justin Van Duyne",
+    "Evan Scott"
    ]
   },
   {
-   "away": "San Antonio",
-   "home": "Dallas",
+   "away": "Memphis",
+   "home": "Portland",
    "refs": [
-    "Scott Foster",
-    "Sean Corbin",
-    "Brandon Adair"
+    "James Capers",
+    "Ed Malloy",
+    "Che Flores"
    ]
   },
   {
-   "away": "Delaware",
-   "home": "Greensboro",
+   "away": "Valley",
+   "home": "Rip City",
    "refs": [
-    "Evan Singletary",
-    "Ashley Birch",
-    "Ashley Gloss"
+    "Quincy Smith",
+    "Hortencia Sanchez-Carrizales",
+    "Joe Prince"
    ]
   },
   {
-   "away": "Cleveland",
-   "home": "Noblesville",
+   "away": "Wisconsin",
+   "home": "Grand Rapids",
    "refs": [
-    "Leah Lanie",
-    "Austin Spiker",
-    "Carlos Peralta Ortega"
+    "JP Primm",
+    "Ryo Hasebe",
+    "Lance Gordon"
    ]
   },
   {
-   "away": "College Park",
-   "home": "Westchester",
+   "away": "Texas",
+   "home": "Oklahoma City",
    "refs": [
-    "Italo Araujo",
-    "Bobby Bissant III",
-    "Emily Murphy"
-   ]
-  },
-  {
-   "away": "Laketown",
-   "home": "Memphis",
-   "refs": [
-    "Julian Scott",
     "Genesis Perrymond",
-    "Jafar Kinsey"
+    "Tyler Mirkovich",
+    "Reihen Knysh"
    ]
   },
   {
    "away": "Motor City",
    "home": "Sioux Falls",
    "refs": [
-    "Gina Catanzariti",
-    "Ryo Hasebe",
-    "Reihen Knysh"
-   ]
-  },
-  {
-   "away": "Iowa",
-   "home": "Windy City",
-   "refs": [
-    "Ian McClenny",
+    "Cameron Garber",
     "Jessyca Christopher",
-    "GZ Finney-Smith"
+    "Alicia Shivers"
    ]
   }
  ]

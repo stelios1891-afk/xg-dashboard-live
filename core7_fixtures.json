@@ -1,34 +1,7 @@
 {
 "SerieA": {
-"fetched_at": "2026-12-05T07:03:48+00:00",
+"fetched_at": "2026-12-05T22:15:07+00:00",
 "fx": [
-{
-"gw": 14,
-"utc": "2026-12-05T14:00:00Z",
-"fid": 5749777,
-"home_name": "Monza",
-"home_id": 6504,
-"away_name": "Como",
-"away_id": 10171
-},
-{
-"gw": 14,
-"utc": "2026-12-05T17:00:00Z",
-"fid": 5749773,
-"home_name": "Frosinone",
-"home_id": 9891,
-"away_name": "Inter",
-"away_id": 8636
-},
-{
-"gw": 14,
-"utc": "2026-12-05T19:45:00Z",
-"fid": 5749778,
-"home_name": "Napoli",
-"home_id": 9875,
-"away_name": "Lecce",
-"away_id": 9888
-},
 {
 "gw": 14,
 "utc": "2026-12-06T11:30:00Z",
@@ -2246,44 +2219,8 @@
 ]
 },
 "Eredivisie": {
-"fetched_at": "2026-12-05T07:03:49+00:00",
+"fetched_at": "2026-12-05T22:15:08+00:00",
 "fx": [
-{
-"gw": 15,
-"utc": "2026-12-05T15:30:00Z",
-"fid": 5781823,
-"home_name": "Willem II",
-"home_id": 8525,
-"away_name": "Feyenoord",
-"away_id": 10235
-},
-{
-"gw": 15,
-"utc": "2026-12-05T17:45:00Z",
-"fid": 5781830,
-"home_name": "Sparta Rotterdam",
-"home_id": 8614,
-"away_name": "NEC Nijmegen",
-"away_id": 8464
-},
-{
-"gw": 15,
-"utc": "2026-12-05T19:00:00Z",
-"fid": 5781824,
-"home_name": "AZ Alkmaar",
-"home_id": 10229,
-"away_name": "PSV Eindhoven",
-"away_id": 8640
-},
-{
-"gw": 15,
-"utc": "2026-12-05T20:00:00Z",
-"fid": 5781829,
-"home_name": "Fortuna Sittard",
-"home_id": 6422,
-"away_name": "PEC Zwolle",
-"away_id": 6413
-},
 {
 "gw": 15,
 "utc": "2026-12-06T11:15:00Z",
@@ -3862,71 +3799,8 @@
 ]
 },
 "EPL": {
-"fetched_at": "2026-12-05T07:03:47+00:00",
+"fetched_at": "2026-12-05T22:15:07+00:00",
 "fx": [
-{
-"gw": 14,
-"utc": "2026-12-05T12:30:00Z",
-"fid": 5795548,
-"home_name": "Chelsea",
-"home_id": 8455,
-"away_name": "Liverpool",
-"away_id": 8650
-},
-{
-"gw": 14,
-"utc": "2026-12-05T15:00:00Z",
-"fid": 5795545,
-"home_name": "AFC Bournemouth",
-"home_id": 8678,
-"away_name": "Hull City",
-"away_id": 8667
-},
-{
-"gw": 14,
-"utc": "2026-12-05T15:00:00Z",
-"fid": 5795546,
-"home_name": "Aston Villa",
-"home_id": 10252,
-"away_name": "Crystal Palace",
-"away_id": 9826
-},
-{
-"gw": 14,
-"utc": "2026-12-05T15:00:00Z",
-"fid": 5795550,
-"home_name": "Leeds United",
-"home_id": 8463,
-"away_name": "Ipswich Town",
-"away_id": 9902
-},
-{
-"gw": 14,
-"utc": "2026-12-05T15:00:00Z",
-"fid": 5795551,
-"home_name": "Manchester United",
-"home_id": 10260,
-"away_name": "Coventry City",
-"away_id": 8669
-},
-{
-"gw": 14,
-"utc": "2026-12-05T17:30:00Z",
-"fid": 5795553,
-"home_name": "Nottingham Forest",
-"home_id": 10203,
-"away_name": "Brighton & Hove Albion",
-"away_id": 10204
-},
-{
-"gw": 14,
-"utc": "2026-12-05T20:00:00Z",
-"fid": 5795547,
-"home_name": "Brentford",
-"home_id": 9937,
-"away_name": "Manchester City",
-"away_id": 8456
-},
 {
 "gw": 14,
 "utc": "2026-12-06T14:00:00Z",
@@ -6117,53 +5991,8 @@
 ]
 },
 "Ligue1": {
-"fetched_at": "2026-12-05T07:03:49+00:00",
+"fetched_at": "2026-12-05T22:15:08+00:00",
 "fx": [
-{
-"gw": 13,
-"utc": "2026-12-05T16:15:00Z",
-"fid": 5803010,
-"home_name": "Lille",
-"home_id": 8639,
-"away_name": "Auxerre",
-"away_id": 8583
-},
-{
-"gw": 13,
-"utc": "2026-12-05T19:45:00Z",
-"fid": 5803009,
-"home_name": "Lens",
-"home_id": 8588,
-"away_name": "Le Havre",
-"away_id": 9746
-},
-{
-"gw": 13,
-"utc": "2026-12-05T19:45:00Z",
-"fid": 5803012,
-"home_name": "Monaco",
-"home_id": 9829,
-"away_name": "Angers",
-"away_id": 8121
-},
-{
-"gw": 13,
-"utc": "2026-12-05T19:45:00Z",
-"fid": 5803013,
-"home_name": "Paris FC",
-"home_id": 6379,
-"away_name": "Le Mans",
-"away_id": 8682
-},
-{
-"gw": 13,
-"utc": "2026-12-05T19:45:00Z",
-"fid": 5803015,
-"home_name": "Strasbourg",
-"home_id": 9848,
-"away_name": "Lorient",
-"away_id": 8689
-},
 {
 "gw": 13,
 "utc": "2026-12-06T14:00:00Z",
@@ -7895,44 +7724,8 @@
 ]
 },
 "LaLiga": {
-"fetched_at": "2026-12-05T07:03:47+00:00",
+"fetched_at": "2026-12-05T22:15:07+00:00",
 "fx": [
-{
-"gw": 15,
-"utc": "2026-12-05T13:00:00Z",
-"fid": 5868157,
-"home_name": "Racing Santander",
-"home_id": 8696,
-"away_name": "Deportivo A Coruña",
-"away_id": 9783
-},
-{
-"gw": 15,
-"utc": "2026-12-05T15:15:00Z",
-"fid": 5868158,
-"home_name": "Rayo Vallecano",
-"home_id": 8370,
-"away_name": "Levante",
-"away_id": 8581
-},
-{
-"gw": 15,
-"utc": "2026-12-05T17:30:00Z",
-"fid": 5868160,
-"home_name": "Villarreal",
-"home_id": 10205,
-"away_name": "Real Sociedad",
-"away_id": 8560
-},
-{
-"gw": 15,
-"utc": "2026-12-05T20:00:00Z",
-"fid": 5868154,
-"home_name": "Barcelona",
-"home_id": 8634,
-"away_name": "Celta Vigo",
-"away_id": 9910
-},
 {
 "gw": 15,
 "utc": "2026-12-06T13:00:00Z",
@@ -10042,62 +9835,8 @@
 ]
 },
 "Bundesliga": {
-"fetched_at": "2026-12-05T07:03:48+00:00",
+"fetched_at": "2026-12-05T22:15:07+00:00",
 "fx": [
-{
-"gw": 12,
-"utc": "2026-12-05T14:30:00Z",
-"fid": 5881242,
-"home_name": "Augsburg",
-"home_id": 8406,
-"away_name": "1. FC Köln",
-"away_id": 8722
-},
-{
-"gw": 12,
-"utc": "2026-12-05T14:30:00Z",
-"fid": 5881243,
-"home_name": "Bayer Leverkusen",
-"home_id": 8178,
-"away_name": "Borussia Mönchengladbach",
-"away_id": 9788
-},
-{
-"gw": 12,
-"utc": "2026-12-05T14:30:00Z",
-"fid": 5881247,
-"home_name": "Freiburg",
-"home_id": 8358,
-"away_name": "Hoffenheim",
-"away_id": 8226
-},
-{
-"gw": 12,
-"utc": "2026-12-05T14:30:00Z",
-"fid": 5881248,
-"home_name": "RB Leipzig",
-"home_id": 178475,
-"away_name": "Mainz 05",
-"away_id": 9905
-},
-{
-"gw": 12,
-"utc": "2026-12-05T14:30:00Z",
-"fid": 5881250,
-"home_name": "Union Berlin",
-"home_id": 8149,
-"away_name": "Hamburger SV",
-"away_id": 9790
-},
-{
-"gw": 12,
-"utc": "2026-12-05T17:30:00Z",
-"fid": 5881245,
-"home_name": "Eintracht Frankfurt",
-"home_id": 9810,
-"away_name": "Werder Bremen",
-"away_id": 8697
-},
 {
 "gw": 12,
 "utc": "2026-12-06T14:30:00Z",
@@ -11901,35 +11640,8 @@
 ]
 },
 "PrimeiraLiga": {
-"fetched_at": "2026-12-05T07:03:49+00:00",
+"fetched_at": "2026-12-05T22:15:08+00:00",
 "fx": [
-{
-"gw": 13,
-"utc": "2026-12-05T15:30:00Z",
-"fid": 5887695,
-"home_name": "Nacional",
-"home_id": 10214,
-"away_name": "Benfica",
-"away_id": 9772
-},
-{
-"gw": 13,
-"utc": "2026-12-05T18:00:00Z",
-"fid": 5887697,
-"home_name": "Santa Clara",
-"home_id": 1567,
-"away_name": "FC Porto",
-"away_id": 9773
-},
-{
-"gw": 13,
-"utc": "2026-12-05T20:30:00Z",
-"fid": 5887692,
-"home_name": "Braga",
-"home_id": 10264,
-"away_name": "Arouca",
-"away_id": 158085
-},
 {
 "gw": 13,
 "utc": "2026-12-06T15:30:00Z",
