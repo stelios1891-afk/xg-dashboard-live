@@ -1,0 +1,228 @@
+{
+ "checked": "2026-12-10T23:30+00:00",
+ "upcoming_matches": 18,
+ "leagues": {
+  "AlbaniaKategoriaSuperiore": {
+   "status": "OK",
+   "finished": 75,
+   "in_file": 75,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 17:30"
+  },
+  "Allsvenskan": {
+   "status": "OK",
+   "finished": 240,
+   "in_file": 240,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "29/11 14:00"
+  },
+  "Belgium": {
+   "status": "OK",
+   "finished": 117,
+   "in_file": 117,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "29/11 18:15"
+  },
+  "BosniaPremierLeague": {
+   "status": "OK",
+   "finished": 84,
+   "in_file": 84,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "06/12 16:30"
+  },
+  "BulgariaFirstLeague": {
+   "status": "OK",
+   "finished": 116,
+   "in_file": 116,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 16:00"
+  },
+  "Bundesliga": {
+   "status": "OK",
+   "finished": 108,
+   "in_file": 108,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "06/12 16:30"
+  },
+  "CroatiaHNL": {
+   "status": "OK",
+   "finished": 78,
+   "in_file": 78,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 17:00"
+  },
+  "CyprusFirstDivision": {
+   "status": "OK",
+   "finished": 91,
+   "in_file": 91,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "08/12 17:00"
+  },
+  "CzechFirstLeague": {
+   "status": "OK",
+   "finished": 136,
+   "in_file": 136,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "06/12 17:00"
+  },
+  "DanishSuperLiga": {
+   "status": "OK",
+   "finished": 102,
+   "in_file": 102,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 18:00"
+  },
+  "EPL": {
+   "status": "OK",
+   "finished": 140,
+   "in_file": 140,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "06/12 16:30"
+  },
+  "Eliteserien": {
+   "status": "OK",
+   "finished": 232,
+   "in_file": 232,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "06/12 18:15"
+  },
+  "Eredivisie": {
+   "status": "OK",
+   "finished": 134,
+   "in_file": 134,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "06/12 13:30"
+  },
+  "FinlandVeikkausliiga": {
+   "status": "OK",
+   "finished": 177,
+   "in_file": 177,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "08/11 13:00"
+  },
+  "GeorgiaErovnuliLiga": {
+   "status": "OK",
+   "finished": 180,
+   "in_file": 180,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "05/12 10:30"
+  },
+  "GreeceSL": {
+   "status": "OK",
+   "finished": 89,
+   "in_file": 89,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 17:00"
+  },
+  "KazakhstanPremierLeague": {
+   "status": "OK",
+   "finished": 239,
+   "in_file": 239,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "31/10 10:00"
+  },
+  "LaLiga": {
+   "status": "OK",
+   "finished": 152,
+   "in_file": 152,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "09/12 19:00"
+  },
+  "LatviaVirsliga": {
+   "status": "OK",
+   "finished": 179,
+   "in_file": 179,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "08/11 11:00"
+  },
+  "LithuaniaALyga": {
+   "status": "OK",
+   "finished": 144,
+   "in_file": 144,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "08/11 12:15"
+  },
+  "PrimeiraLiga": {
+   "status": "OK",
+   "finished": 116,
+   "in_file": 116,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 20:15"
+  },
+  "RomaniaLigaI": {
+   "status": "OK",
+   "finished": 144,
+   "in_file": 144,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 18:00"
+  },
+  "ScottishPrem": {
+   "status": "OK",
+   "finished": 101,
+   "in_file": 101,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 20:00"
+  },
+  "SerbiaSuperLiga": {
+   "status": "OK",
+   "finished": 126,
+   "in_file": 126,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "10/12 12:00"
+  },
+  "SerieA": {
+   "status": "OK",
+   "finished": 140,
+   "in_file": 140,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 19:45"
+  },
+  "SwissSuperleague": {
+   "status": "OK",
+   "finished": 96,
+   "in_file": 96,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "06/12 15:30"
+  },
+  "TurkishSuperLig": {
+   "status": "OK",
+   "finished": 126,
+   "in_file": 126,
+   "missing": 0,
+   "missing_euro_teams": [],
+   "last_finished": "07/12 17:00"
+  }
+ },
+ "ben_fallback": {
+  "mode": "elo",
+  "fallback": {}
+ },
+ "no_elo": [],
+ "missing": []
+}

@@ -1,0 +1,5332 @@
+{
+ "updated": "2026-12-10T05:20Z",
+ "season": "2627",
+ "lam": 0.5,
+ "learn_min_played": 6,
+ "apply_md": 15,
+ "short_lines": [
+  0.5,
+  0.75
+ ],
+ "leagues": {
+  "EPL": {
+   "teams": {
+    "9825": {
+     "name": "Arsenal",
+     "o": 0.3678,
+     "n": 8
+    },
+    "8650": {
+     "name": "Liverpool",
+     "o": 0.3199,
+     "n": 8
+    },
+    "8456": {
+     "name": "Manchester City",
+     "o": 0.3186,
+     "n": 8
+    },
+    "8586": {
+     "name": "Tottenham Hotspur",
+     "o": 0.2475,
+     "n": 8
+    },
+    "10252": {
+     "name": "Aston Villa",
+     "o": 0.1273,
+     "n": 8
+    },
+    "10261": {
+     "name": "Newcastle United",
+     "o": 0.0482,
+     "n": 8
+    },
+    "8668": {
+     "name": "Everton",
+     "o": 0.046,
+     "n": 8
+    },
+    "8678": {
+     "name": "AFC Bournemouth",
+     "o": 0.0346,
+     "n": 8
+    },
+    "9937": {
+     "name": "Brentford",
+     "o": 0.0083,
+     "n": 8
+    },
+    "8463": {
+     "name": "Leeds United",
+     "o": 0.0004,
+     "n": 8
+    },
+    "8455": {
+     "name": "Chelsea",
+     "o": -0.0057,
+     "n": 8
+    },
+    "10203": {
+     "name": "Nottingham Forest",
+     "o": -0.0399,
+     "n": 8
+    },
+    "10204": {
+     "name": "Brighton & Hove Albion",
+     "o": -0.0636,
+     "n": 8
+    },
+    "10260": {
+     "name": "Manchester United",
+     "o": -0.0641,
+     "n": 8
+    },
+    "9826": {
+     "name": "Crystal Palace",
+     "o": -0.1224,
+     "n": 8
+    },
+    "9879": {
+     "name": "Fulham",
+     "o": -0.1234,
+     "n": 8
+    },
+    "8472": {
+     "name": "Sunderland",
+     "o": -0.1813,
+     "n": 8
+    },
+    "9902": {
+     "name": "Ipswich Town",
+     "o": -0.1963,
+     "n": 8
+    },
+    "8669": {
+     "name": "Coventry City",
+     "o": -0.2449,
+     "n": 8
+    },
+    "8667": {
+     "name": "Hull City",
+     "o": -0.477,
+     "n": 8
+    }
+   },
+   "matches": 140,
+   "learnable": 80,
+   "learned": 80,
+   "log": [
+    {
+     "date": "2026-10-31",
+     "h": "AFC Bournemouth",
+     "a": "Leeds United",
+     "played": 8,
+     "s_mod": 0.47,
+     "s": 0.55,
+     "line": -0.5,
+     "s_mkt": 0.436,
+     "e": -0.114
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Aston Villa",
+     "a": "Fulham",
+     "played": 8,
+     "s_mod": 0.231,
+     "s": 0.111,
+     "line": -0.5,
+     "s_mkt": 0.562,
+     "e": 0.451
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Brentford",
+     "a": "Nottingham Forest",
+     "played": 8,
+     "s_mod": 0.273,
+     "s": 0.479,
+     "line": -0.25,
+     "s_mkt": 0.357,
+     "e": -0.121
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Chelsea",
+     "a": "Manchester United",
+     "played": 8,
+     "s_mod": 0.257,
+     "s": 0.426,
+     "line": -0.25,
+     "s_mkt": 0.28,
+     "e": -0.146
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Coventry City",
+     "a": "Sunderland",
+     "played": 8,
+     "s_mod": 0.098,
+     "s": -0.1,
+     "line": 0.25,
+     "s_mkt": -0.239,
+     "e": -0.139
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Hull City",
+     "a": "Ipswich Town",
+     "played": 8,
+     "s_mod": 0.134,
+     "s": 0.089,
+     "line": 0.25,
+     "s_mkt": -0.148,
+     "e": -0.238
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Manchester City",
+     "a": "Brighton & Hove Albion",
+     "played": 8,
+     "s_mod": 0.549,
+     "s": 0.751,
+     "line": -0.75,
+     "s_mkt": 0.908,
+     "e": 0.157
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Tottenham Hotspur",
+     "a": "Crystal Palace",
+     "played": 8,
+     "s_mod": 0.444,
+     "s": 0.691,
+     "line": -0.75,
+     "s_mkt": 0.908,
+     "e": 0.218
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Liverpool",
+     "a": "Arsenal",
+     "played": 8,
+     "s_mod": -0.315,
+     "s": -0.357,
+     "line": 0.25,
+     "s_mkt": -0.217,
+     "e": 0.14
+    },
+    {
+     "date": "2026-11-02",
+     "h": "Newcastle United",
+     "a": "Everton",
+     "played": 8,
+     "s_mod": 0.226,
+     "s": 0.369,
+     "line": -0.25,
+     "s_mkt": 0.367,
+     "e": -0.002
+    },
+    {
+     "date": "2026-11-06",
+     "h": "Everton",
+     "a": "Coventry City",
+     "played": 9,
+     "s_mod": 0.536,
+     "s": 0.624,
+     "line": -0.75,
+     "s_mkt": 0.943,
+     "e": 0.319
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Arsenal",
+     "a": "Hull City",
+     "played": 9,
+     "s_mod": 1.509,
+     "s": 1.89,
+     "line": -2.25,
+     "s_mkt": 2.425,
+     "e": 0.535
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Fulham",
+     "a": "Newcastle United",
+     "played": 9,
+     "s_mod": 0.495,
+     "s": 0.362,
+     "line": -0.5,
+     "s_mkt": 0.547,
+     "e": 0.185
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Leeds United",
+     "a": "Tottenham Hotspur",
+     "played": 9,
+     "s_mod": 0.105,
+     "s": -0.1,
+     "line": 0.0,
+     "s_mkt": -0.064,
+     "e": 0.037
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Nottingham Forest",
+     "a": "Manchester City",
+     "played": 9,
+     "s_mod": -0.478,
+     "s": -0.75,
+     "line": 0.75,
+     "s_mkt": -0.98,
+     "e": -0.231
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Brighton & Hove Albion",
+     "a": "Brentford",
+     "played": 9,
+     "s_mod": 0.719,
+     "s": 0.565,
+     "line": -0.5,
+     "s_mkt": 0.685,
+     "e": 0.12
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Crystal Palace",
+     "a": "Liverpool",
+     "played": 9,
+     "s_mod": -0.643,
+     "s": -0.962,
+     "line": 1.0,
+     "s_mkt": -1.193,
+     "e": -0.23
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Ipswich Town",
+     "a": "AFC Bournemouth",
+     "played": 9,
+     "s_mod": -0.536,
+     "s": -0.635,
+     "line": 0.5,
+     "s_mkt": -0.564,
+     "e": 0.071
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Manchester United",
+     "a": "Aston Villa",
+     "played": 9,
+     "s_mod": 0.536,
+     "s": 0.443,
+     "line": -0.5,
+     "s_mkt": 0.55,
+     "e": 0.107
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Sunderland",
+     "a": "Chelsea",
+     "played": 9,
+     "s_mod": -0.39,
+     "s": -0.328,
+     "line": 0.25,
+     "s_mkt": -0.228,
+     "e": 0.1
+    },
+    {
+     "date": "2026-11-21",
+     "h": "AFC Bournemouth",
+     "a": "Nottingham Forest",
+     "played": 10,
+     "s_mod": 0.406,
+     "s": 0.579,
+     "line": -0.5,
+     "s_mkt": 0.481,
+     "e": -0.098
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Aston Villa",
+     "a": "Sunderland",
+     "played": 10,
+     "s_mod": 0.464,
+     "s": 0.347,
+     "line": -0.75,
+     "s_mkt": 0.806,
+     "e": 0.459
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Chelsea",
+     "a": "Leeds United",
+     "played": 10,
+     "s_mod": 0.435,
+     "s": 0.404,
+     "line": -0.5,
+     "s_mkt": 0.575,
+     "e": 0.171
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Coventry City",
+     "a": "Crystal Palace",
+     "played": 10,
+     "s_mod": 0.252,
+     "s": 0.178,
+     "line": 0.0,
+     "s_mkt": 0.105,
+     "e": -0.073
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Manchester City",
+     "a": "Fulham",
+     "played": 10,
+     "s_mod": 1.033,
+     "s": 1.311,
+     "line": -1.25,
+     "s_mkt": 1.505,
+     "e": 0.195
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Newcastle United",
+     "a": "Arsenal",
+     "played": 10,
+     "s_mod": -0.79,
+     "s": -1.083,
+     "line": 1.0,
+     "s_mkt": -1.178,
+     "e": -0.095
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Tottenham Hotspur",
+     "a": "Ipswich Town",
+     "played": 10,
+     "s_mod": 0.686,
+     "s": 0.941,
+     "line": -1.0,
+     "s_mkt": 1.218,
+     "e": 0.277
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Hull City",
+     "a": "Brighton & Hove Albion",
+     "played": 10,
+     "s_mod": -0.913,
+     "s": -1.197,
+     "line": 1.25,
+     "s_mkt": -1.273,
+     "e": -0.076
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Liverpool",
+     "a": "Manchester United",
+     "played": 10,
+     "s_mod": 0.519,
+     "s": 0.812,
+     "line": -0.75,
+     "s_mkt": 0.713,
+     "e": -0.098
+    },
+    {
+     "date": "2026-11-23",
+     "h": "Brentford",
+     "a": "Everton",
+     "played": 10,
+     "s_mod": 0.446,
+     "s": 0.485,
+     "line": -0.25,
+     "s_mkt": 0.349,
+     "e": -0.136
+    },
+    {
+     "date": "2026-11-27",
+     "h": "Nottingham Forest",
+     "a": "Chelsea",
+     "played": 11,
+     "s_mod": 0.202,
+     "s": 0.037,
+     "line": 0.0,
+     "s_mkt": 0.16,
+     "e": 0.122
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Ipswich Town",
+     "a": "Aston Villa",
+     "played": 11,
+     "s_mod": -0.241,
+     "s": -0.457,
+     "line": 0.5,
+     "s_mkt": -0.491,
+     "e": -0.034
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Leeds United",
+     "a": "Coventry City",
+     "played": 11,
+     "s_mod": 0.842,
+     "s": 1.109,
+     "line": -1.25,
+     "s_mkt": 1.281,
+     "e": 0.173
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Manchester United",
+     "a": "Brentford",
+     "played": 11,
+     "s_mod": 0.147,
+     "s": 0.135,
+     "line": -0.25,
+     "s_mkt": 0.219,
+     "e": 0.084
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Arsenal",
+     "a": "Manchester City",
+     "played": 11,
+     "s_mod": 0.359,
+     "s": 0.39,
+     "line": -0.5,
+     "s_mkt": 0.477,
+     "e": 0.087
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Brighton & Hove Albion",
+     "a": "Newcastle United",
+     "played": 11,
+     "s_mod": 1.029,
+     "s": 1.001,
+     "line": -1.0,
+     "s_mkt": 1.035,
+     "e": 0.034
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Crystal Palace",
+     "a": "Hull City",
+     "played": 11,
+     "s_mod": 0.378,
+     "s": 0.581,
+     "line": -0.5,
+     "s_mkt": 0.649,
+     "e": 0.068
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Everton",
+     "a": "Liverpool",
+     "played": 11,
+     "s_mod": -0.557,
+     "s": -0.759,
+     "line": 0.75,
+     "s_mkt": -0.86,
+     "e": -0.101
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Fulham",
+     "a": "AFC Bournemouth",
+     "played": 11,
+     "s_mod": -0.092,
+     "s": -0.18,
+     "line": 0.0,
+     "s_mkt": -0.109,
+     "e": 0.071
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Sunderland",
+     "a": "Tottenham Hotspur",
+     "played": 11,
+     "s_mod": -0.12,
+     "s": -0.41,
+     "line": 0.5,
+     "s_mkt": -0.54,
+     "e": -0.131
+    },
+    {
+     "date": "2026-12-01",
+     "h": "Coventry City",
+     "a": "Ipswich Town",
+     "played": 12,
+     "s_mod": 0.271,
+     "s": 0.064,
+     "line": -0.25,
+     "s_mkt": 0.233,
+     "e": 0.169
+    },
+    {
+     "date": "2026-12-02",
+     "h": "AFC Bournemouth",
+     "a": "Brighton & Hove Albion",
+     "played": 12,
+     "s_mod": 0.03,
+     "s": 0.054,
+     "line": 0.0,
+     "s_mkt": 0.115,
+     "e": 0.061
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Aston Villa",
+     "a": "Everton",
+     "played": 12,
+     "s_mod": 0.476,
+     "s": 0.598,
+     "line": -0.5,
+     "s_mkt": 0.647,
+     "e": 0.049
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Brentford",
+     "a": "Arsenal",
+     "played": 12,
+     "s_mod": -0.311,
+     "s": -0.682,
+     "line": 0.5,
+     "s_mkt": -0.566,
+     "e": 0.116
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Chelsea",
+     "a": "Crystal Palace",
+     "played": 12,
+     "s_mod": 0.924,
+     "s": 1.087,
+     "line": -0.75,
+     "s_mkt": 0.964,
+     "e": -0.123
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Hull City",
+     "a": "Nottingham Forest",
+     "played": 12,
+     "s_mod": -0.257,
+     "s": -0.554,
+     "line": 0.5,
+     "s_mkt": -0.748,
+     "e": -0.194
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Liverpool",
+     "a": "Sunderland",
+     "played": 12,
+     "s_mod": 1.039,
+     "s": 1.323,
+     "line": -1.5,
+     "s_mkt": 1.68,
+     "e": 0.356
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Manchester City",
+     "a": "Leeds United",
+     "played": 12,
+     "s_mod": 0.664,
+     "s": 0.9,
+     "line": -1.0,
+     "s_mkt": 1.159,
+     "e": 0.259
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Newcastle United",
+     "a": "Manchester United",
+     "played": 12,
+     "s_mod": 0.039,
+     "s": 0.009,
+     "line": 0.0,
+     "s_mkt": 0.111,
+     "e": 0.102
+    },
+    {
+     "date": "2026-12-03",
+     "h": "Tottenham Hotspur",
+     "a": "Fulham",
+     "played": 12,
+     "s_mod": 0.282,
+     "s": 0.67,
+     "line": -0.5,
+     "s_mkt": 0.622,
+     "e": -0.048
+    },
+    {
+     "date": "2026-12-05",
+     "h": "AFC Bournemouth",
+     "a": "Hull City",
+     "played": 13,
+     "s_mod": 0.977,
+     "s": 1.413,
+     "line": -1.25,
+     "s_mkt": 1.564,
+     "e": 0.151
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Aston Villa",
+     "a": "Crystal Palace",
+     "played": 13,
+     "s_mod": 0.824,
+     "s": 1.074,
+     "line": -1.0,
+     "s_mkt": 1.073,
+     "e": -0.002
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Brentford",
+     "a": "Manchester City",
+     "played": 13,
+     "s_mod": -0.245,
+     "s": -0.577,
+     "line": 0.5,
+     "s_mkt": -0.534,
+     "e": 0.043
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Chelsea",
+     "a": "Liverpool",
+     "played": 13,
+     "s_mod": -0.198,
+     "s": -0.555,
+     "line": 0.5,
+     "s_mkt": -0.493,
+     "e": 0.062
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Leeds United",
+     "a": "Ipswich Town",
+     "played": 13,
+     "s_mod": 1.065,
+     "s": 1.188,
+     "line": -1.25,
+     "s_mkt": 1.335,
+     "e": 0.147
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Manchester United",
+     "a": "Coventry City",
+     "played": 13,
+     "s_mod": 0.916,
+     "s": 1.171,
+     "line": -1.0,
+     "s_mkt": 1.023,
+     "e": -0.148
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Nottingham Forest",
+     "a": "Brighton & Hove Albion",
+     "played": 13,
+     "s_mod": -0.267,
+     "s": -0.254,
+     "line": 0.25,
+     "s_mkt": -0.232,
+     "e": 0.022
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Everton",
+     "a": "Fulham",
+     "played": 13,
+     "s_mod": 0.02,
+     "s": 0.06,
+     "line": -0.25,
+     "s_mkt": 0.319,
+     "e": 0.258
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Newcastle United",
+     "a": "Sunderland",
+     "played": 13,
+     "s_mod": 0.478,
+     "s": 0.599,
+     "line": -0.75,
+     "s_mkt": 0.816,
+     "e": 0.217
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Tottenham Hotspur",
+     "a": "Arsenal",
+     "played": 13,
+     "s_mod": -0.418,
+     "s": -0.423,
+     "line": 0.5,
+     "s_mkt": -0.653,
+     "e": -0.23
+    }
+   ]
+  },
+  "LaLiga": {
+   "teams": {
+    "8633": {
+     "name": "Real Madrid",
+     "o": 0.7849,
+     "n": 10
+    },
+    "8634": {
+     "name": "Barcelona",
+     "o": 0.486,
+     "n": 10
+    },
+    "9906": {
+     "name": "Atlético Madrid",
+     "o": 0.3658,
+     "n": 10
+    },
+    "8603": {
+     "name": "Real Betis",
+     "o": 0.1498,
+     "n": 9
+    },
+    "8302": {
+     "name": "Sevilla",
+     "o": 0.091,
+     "n": 9
+    },
+    "8315": {
+     "name": "Athletic Club",
+     "o": 0.0698,
+     "n": 8
+    },
+    "8560": {
+     "name": "Real Sociedad",
+     "o": 0.0652,
+     "n": 10
+    },
+    "9910": {
+     "name": "Celta Vigo",
+     "o": 0.0141,
+     "n": 9
+    },
+    "9783": {
+     "name": "Deportivo A Coruña",
+     "o": -0.0322,
+     "n": 9
+    },
+    "8370": {
+     "name": "Rayo Vallecano",
+     "o": -0.0347,
+     "n": 8
+    },
+    "9866": {
+     "name": "Deportivo Alavés",
+     "o": -0.0782,
+     "n": 8
+    },
+    "10267": {
+     "name": "Valencia",
+     "o": -0.0848,
+     "n": 9
+    },
+    "10205": {
+     "name": "Villarreal",
+     "o": -0.0907,
+     "n": 8
+    },
+    "8371": {
+     "name": "Osasuna",
+     "o": -0.0946,
+     "n": 9
+    },
+    "8305": {
+     "name": "Getafe",
+     "o": -0.1837,
+     "n": 9
+    },
+    "8696": {
+     "name": "Racing Santander",
+     "o": -0.19,
+     "n": 9
+    },
+    "9864": {
+     "name": "Málaga",
+     "o": -0.2155,
+     "n": 9
+    },
+    "8581": {
+     "name": "Levante",
+     "o": -0.2361,
+     "n": 9
+    },
+    "8558": {
+     "name": "Espanyol",
+     "o": -0.3683,
+     "n": 9
+    },
+    "10268": {
+     "name": "Elche",
+     "o": -0.4176,
+     "n": 9
+    }
+   },
+   "matches": 152,
+   "learnable": 91,
+   "learned": 90,
+   "log": [
+    {
+     "date": "2026-10-24",
+     "h": "Rayo Vallecano",
+     "a": "Elche",
+     "played": 8,
+     "s_mod": 0.474,
+     "s": 0.74,
+     "line": -0.75,
+     "s_mkt": 0.816,
+     "e": 0.076
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Valencia",
+     "a": "Villarreal",
+     "played": 9,
+     "s_mod": -0.234,
+     "s": -0.26,
+     "line": 0.25,
+     "s_mkt": -0.409,
+     "e": -0.149
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Athletic Club",
+     "a": "Getafe",
+     "played": 8,
+     "s_mod": 0.803,
+     "s": 0.806,
+     "line": -1.0,
+     "s_mkt": 1.151,
+     "e": 0.344
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Celta Vigo",
+     "a": "Real Betis",
+     "played": 9,
+     "s_mod": 0.136,
+     "s": 0.107,
+     "line": 0.0,
+     "s_mkt": 0.007,
+     "e": -0.099
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Barcelona",
+     "a": "Real Madrid",
+     "played": 9,
+     "s_mod": 0.926,
+     "s": 1.109,
+     "line": -1.0,
+     "s_mkt": 1.203,
+     "e": 0.094
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Real Sociedad",
+     "a": "Levante",
+     "played": 9,
+     "s_mod": 0.766,
+     "s": 1.016,
+     "line": -1.0,
+     "s_mkt": 1.212,
+     "e": 0.196
+    },
+    {
+     "date": "2026-10-26",
+     "h": "Sevilla",
+     "a": "Osasuna",
+     "played": 9,
+     "s_mod": 0.5,
+     "s": 0.5,
+     "line": -0.5,
+     "s_mkt": 0.613,
+     "e": 0.113
+    },
+    {
+     "date": "2026-10-30",
+     "h": "Villarreal",
+     "a": "Espanyol",
+     "played": 10,
+     "s_mod": 1.108,
+     "s": 1.328,
+     "line": -1.5,
+     "s_mkt": 1.585,
+     "e": 0.257
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Real Betis",
+     "a": "Málaga",
+     "played": 10,
+     "s_mod": 1.291,
+     "s": 1.483,
+     "line": -1.5,
+     "s_mkt": 1.65,
+     "e": 0.167
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Barcelona",
+     "a": "Deportivo Alavés",
+     "played": 10,
+     "s_mod": 2.006,
+     "s": 2.534,
+     "line": -2.75,
+     "s_mkt": 2.904,
+     "e": 0.369
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Levante",
+     "a": "Atlético Madrid",
+     "played": 10,
+     "s_mod": -0.702,
+     "s": -1.143,
+     "line": 1.25,
+     "s_mkt": -1.328,
+     "e": -0.186
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Rayo Vallecano",
+     "a": "Celta Vigo",
+     "played": 9,
+     "s_mod": 0.155,
+     "s": 0.203,
+     "line": -0.25,
+     "s_mkt": 0.247,
+     "e": 0.044
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Athletic Club",
+     "a": "Real Sociedad",
+     "played": 9,
+     "s_mod": 0.737,
+     "s": 0.646,
+     "line": -0.5,
+     "s_mkt": 0.52,
+     "e": -0.126
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Elche",
+     "a": "Valencia",
+     "played": 10,
+     "s_mod": 0.516,
+     "s": 0.328,
+     "line": -0.25,
+     "s_mkt": 0.337,
+     "e": 0.009
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Getafe",
+     "a": "Sevilla",
+     "played": 10,
+     "s_mod": -0.091,
+     "s": -0.161,
+     "line": 0.25,
+     "s_mkt": -0.324,
+     "e": -0.164
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Racing Santander",
+     "a": "Real Madrid",
+     "played": 10,
+     "s_mod": -1.279,
+     "s": -1.553,
+     "line": 2.0,
+     "s_mkt": -2.203,
+     "e": -0.65
+    },
+    {
+     "date": "2026-11-02",
+     "h": "Deportivo A Coruña",
+     "a": "Osasuna",
+     "played": 10,
+     "s_mod": 0.467,
+     "s": 0.426,
+     "line": -0.25,
+     "s_mkt": 0.455,
+     "e": 0.029
+    },
+    {
+     "date": "2026-11-06",
+     "h": "Sevilla",
+     "a": "Deportivo Alavés",
+     "played": 11,
+     "s_mod": 0.38,
+     "s": 0.479,
+     "line": -0.5,
+     "s_mkt": 0.562,
+     "e": 0.083
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Espanyol",
+     "a": "Deportivo A Coruña",
+     "played": 11,
+     "s_mod": 0.245,
+     "s": 0.161,
+     "line": 0.0,
+     "s_mkt": 0.12,
+     "e": -0.041
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Málaga",
+     "a": "Racing Santander",
+     "played": 11,
+     "s_mod": 0.203,
+     "s": 0.229,
+     "line": -0.25,
+     "s_mkt": 0.301,
+     "e": 0.072
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Osasuna",
+     "a": "Athletic Club",
+     "played": 10,
+     "s_mod": -0.378,
+     "s": -0.516,
+     "line": 0.5,
+     "s_mkt": -0.484,
+     "e": 0.032
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Valencia",
+     "a": "Real Madrid",
+     "played": 11,
+     "s_mod": -0.905,
+     "s": -1.394,
+     "line": 1.75,
+     "s_mkt": -1.921,
+     "e": -0.527
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Atlético Madrid",
+     "a": "Barcelona",
+     "played": 11,
+     "s_mod": -0.263,
+     "s": -0.582,
+     "line": 0.5,
+     "s_mkt": -0.638,
+     "e": -0.055
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Celta Vigo",
+     "a": "Levante",
+     "played": 11,
+     "s_mod": 0.468,
+     "s": 0.731,
+     "line": -0.5,
+     "s_mkt": 0.689,
+     "e": -0.042
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Elche",
+     "a": "Real Betis",
+     "played": 11,
+     "s_mod": 0.001,
+     "s": -0.374,
+     "line": 0.5,
+     "s_mkt": -0.687,
+     "e": -0.313
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Real Sociedad",
+     "a": "Rayo Vallecano",
+     "played": 10,
+     "s_mod": 0.713,
+     "s": 0.805,
+     "line": -0.5,
+     "s_mkt": 0.711,
+     "e": -0.094
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Villarreal",
+     "a": "Getafe",
+     "played": 11,
+     "s_mod": 0.972,
+     "s": 1.256,
+     "line": -1.0,
+     "s_mkt": 1.157,
+     "e": -0.099
+    },
+    {
+     "date": "2026-11-20",
+     "h": "Athletic Club",
+     "a": "Espanyol",
+     "played": 11,
+     "s_mod": 0.844,
+     "s": 1.095,
+     "line": -1.25,
+     "s_mkt": 1.402,
+     "e": 0.307
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Deportivo Alavés",
+     "a": "Deportivo A Coruña",
+     "played": 12,
+     "s_mod": 0.318,
+     "s": 0.32,
+     "line": -0.25,
+     "s_mkt": 0.428,
+     "e": 0.109
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Rayo Vallecano",
+     "a": "Valencia",
+     "played": 11,
+     "s_mod": 0.573,
+     "s": 0.858,
+     "line": -0.5,
+     "s_mkt": 0.547,
+     "e": -0.311
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Real Madrid",
+     "a": "Celta Vigo",
+     "played": 12,
+     "s_mod": 1.278,
+     "s": 1.85,
+     "line": -2.25,
+     "s_mkt": 2.349,
+     "e": 0.499
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Sevilla",
+     "a": "Real Betis",
+     "played": 12,
+     "s_mod": -0.042,
+     "s": -0.256,
+     "line": 0.0,
+     "s_mkt": -0.08,
+     "e": 0.176
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Barcelona",
+     "a": "Villarreal",
+     "played": 12,
+     "s_mod": 1.589,
+     "s": 2.109,
+     "line": -2.25,
+     "s_mkt": 2.38,
+     "e": 0.271
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Getafe",
+     "a": "Atlético Madrid",
+     "played": 12,
+     "s_mod": -0.601,
+     "s": -1.009,
+     "line": 1.0,
+     "s_mkt": -1.124,
+     "e": -0.115
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Osasuna",
+     "a": "Málaga",
+     "played": 12,
+     "s_mod": 0.563,
+     "s": 0.567,
+     "line": -0.75,
+     "s_mkt": 0.812,
+     "e": 0.245
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Racing Santander",
+     "a": "Real Sociedad",
+     "played": 12,
+     "s_mod": -0.209,
+     "s": -0.535,
+     "line": 0.25,
+     "s_mkt": -0.387,
+     "e": 0.148
+    },
+    {
+     "date": "2026-11-23",
+     "h": "Levante",
+     "a": "Elche",
+     "played": 12,
+     "s_mod": 0.283,
+     "s": 0.351,
+     "line": -0.25,
+     "s_mkt": 0.449,
+     "e": 0.097
+    },
+    {
+     "date": "2026-11-27",
+     "h": "Levante",
+     "a": "Racing Santander",
+     "played": 13,
+     "s_mod": 0.73,
+     "s": 0.652,
+     "line": -0.5,
+     "s_mkt": 0.499,
+     "e": -0.153
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Real Betis",
+     "a": "Rayo Vallecano",
+     "played": 12,
+     "s_mod": 0.823,
+     "s": 0.973,
+     "line": -1.0,
+     "s_mkt": 1.038,
+     "e": 0.065
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Elche",
+     "a": "Atlético Madrid",
+     "played": 13,
+     "s_mod": -0.528,
+     "s": -1.158,
+     "line": 1.25,
+     "s_mkt": -1.331,
+     "e": -0.173
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Málaga",
+     "a": "Athletic Club",
+     "played": 12,
+     "s_mod": -0.583,
+     "s": -0.847,
+     "line": 0.75,
+     "s_mkt": -0.921,
+     "e": -0.075
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Real Madrid",
+     "a": "Deportivo Alavés",
+     "played": 13,
+     "s_mod": 1.547,
+     "s": 2.35,
+     "line": -2.25,
+     "s_mkt": 2.463,
+     "e": 0.113
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Celta Vigo",
+     "a": "Villarreal",
+     "played": 13,
+     "s_mod": 0.049,
+     "s": -0.102,
+     "line": 0.0,
+     "s_mkt": 0.078,
+     "e": 0.18
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Deportivo A Coruña",
+     "a": "Barcelona",
+     "played": 13,
+     "s_mod": -1.488,
+     "s": -2.332,
+     "line": 2.0,
+     "s_mkt": -2.063,
+     "e": 0.269
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Real Sociedad",
+     "a": "Sevilla",
+     "played": 13,
+     "s_mod": 0.526,
+     "s": 0.588,
+     "line": -0.25,
+     "s_mkt": 0.408,
+     "e": -0.18
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Valencia",
+     "a": "Osasuna",
+     "played": 13,
+     "s_mod": 0.297,
+     "s": 0.244,
+     "line": -0.25,
+     "s_mkt": 0.482,
+     "e": 0.238
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Espanyol",
+     "a": "Getafe",
+     "played": 13,
+     "s_mod": 0.501,
+     "s": 0.354,
+     "line": -0.25,
+     "s_mkt": 0.475,
+     "e": 0.121
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Barcelona",
+     "a": "Atlético Madrid",
+     "played": 14,
+     "s_mod": 1.284,
+     "s": 1.56,
+     "line": -1.5,
+     "s_mkt": 1.522,
+     "e": -0.037
+    },
+    {
+     "date": "2026-12-02",
+     "h": "Real Sociedad",
+     "a": "Real Madrid",
+     "played": 14,
+     "s_mod": -0.701,
+     "s": -1.359,
+     "line": 1.5,
+     "s_mkt": -1.553,
+     "e": -0.194
+    },
+    {
+     "date": "2026-12-04",
+     "h": "Deportivo Alavés",
+     "a": "Espanyol",
+     "played": 14,
+     "s_mod": 0.345,
+     "s": 0.497,
+     "line": -0.5,
+     "s_mkt": 0.774,
+     "e": 0.277
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Barcelona",
+     "a": "Celta Vigo",
+     "played": 14,
+     "s_mod": 1.833,
+     "s": 2.518,
+     "line": -2.0,
+     "s_mkt": 2.092,
+     "e": -0.426
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Racing Santander",
+     "a": "Deportivo A Coruña",
+     "played": 14,
+     "s_mod": 0.438,
+     "s": 0.432,
+     "line": -0.25,
+     "s_mkt": 0.128,
+     "e": -0.303
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Rayo Vallecano",
+     "a": "Levante",
+     "played": 13,
+     "s_mod": 0.554,
+     "s": 0.82,
+     "line": -0.75,
+     "s_mkt": 0.69,
+     "e": -0.13
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Villarreal",
+     "a": "Real Sociedad",
+     "played": 14,
+     "s_mod": 0.859,
+     "s": 0.821,
+     "line": -0.5,
+     "s_mkt": 0.585,
+     "e": -0.237
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Athletic Club",
+     "a": "Real Madrid",
+     "played": 13,
+     "s_mod": -0.398,
+     "s": -1.065,
+     "line": 1.0,
+     "s_mkt": -1.161,
+     "e": -0.096
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Atlético Madrid",
+     "a": "Real Betis",
+     "played": 14,
+     "s_mod": 0.839,
+     "s": 0.994,
+     "line": -1.0,
+     "s_mkt": 1.116,
+     "e": 0.122
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Getafe",
+     "a": "Valencia",
+     "played": 14,
+     "s_mod": 0.104,
+     "s": -0.053,
+     "line": 0.0,
+     "s_mkt": 0.063,
+     "e": 0.116
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Osasuna",
+     "a": "Elche",
+     "played": 14,
+     "s_mod": 0.345,
+     "s": 0.614,
+     "line": -0.5,
+     "s_mkt": 0.722,
+     "e": 0.108
+    },
+    {
+     "date": "2026-12-07",
+     "h": "Sevilla",
+     "a": "Málaga",
+     "played": 14,
+     "s_mod": 0.997,
+     "s": 1.287,
+     "line": -1.25,
+     "s_mkt": 1.32,
+     "e": 0.032
+    },
+    {
+     "date": "2026-12-09",
+     "h": "Rayo Vallecano",
+     "a": "Athletic Club",
+     "played": 14,
+     "s_mod": -0.025,
+     "s": -0.13
+    }
+   ]
+  },
+  "SerieA": {
+   "teams": {
+    "10171": {
+     "name": "Como",
+     "o": 0.3599,
+     "n": 8
+    },
+    "8535": {
+     "name": "Fiorentina",
+     "o": 0.2081,
+     "n": 8
+    },
+    "9891": {
+     "name": "Frosinone",
+     "o": 0.1712,
+     "n": 8
+    },
+    "8636": {
+     "name": "Inter",
+     "o": 0.1561,
+     "n": 8
+    },
+    "8543": {
+     "name": "Lazio",
+     "o": 0.1462,
+     "n": 8
+    },
+    "9875": {
+     "name": "Napoli",
+     "o": 0.1392,
+     "n": 8
+    },
+    "8564": {
+     "name": "Milan",
+     "o": 0.0848,
+     "n": 8
+    },
+    "9885": {
+     "name": "Juventus",
+     "o": 0.0722,
+     "n": 8
+    },
+    "9804": {
+     "name": "Torino",
+     "o": 0.0647,
+     "n": 8
+    },
+    "8524": {
+     "name": "Atalanta",
+     "o": 0.0593,
+     "n": 8
+    },
+    "8686": {
+     "name": "Roma",
+     "o": 0.0519,
+     "n": 8
+    },
+    "10233": {
+     "name": "Genoa",
+     "o": -0.0106,
+     "n": 8
+    },
+    "7881": {
+     "name": "Venezia",
+     "o": -0.0866,
+     "n": 8
+    },
+    "9857": {
+     "name": "Bologna",
+     "o": -0.1077,
+     "n": 8
+    },
+    "7943": {
+     "name": "Sassuolo",
+     "o": -0.1229,
+     "n": 8
+    },
+    "8529": {
+     "name": "Cagliari",
+     "o": -0.1416,
+     "n": 8
+    },
+    "8600": {
+     "name": "Udinese",
+     "o": -0.1744,
+     "n": 8
+    },
+    "9888": {
+     "name": "Lecce",
+     "o": -0.206,
+     "n": 8
+    },
+    "6504": {
+     "name": "Monza",
+     "o": -0.2619,
+     "n": 8
+    },
+    "10167": {
+     "name": "Parma",
+     "o": -0.4018,
+     "n": 8
+    }
+   },
+   "matches": 140,
+   "learnable": 80,
+   "learned": 80,
+   "log": [
+    {
+     "date": "2026-10-27",
+     "h": "Roma",
+     "a": "Cagliari",
+     "played": 8,
+     "s_mod": 1.47,
+     "s": 1.329,
+     "line": -1.25,
+     "s_mkt": 1.329,
+     "e": -0.0
+    },
+    {
+     "date": "2026-10-27",
+     "h": "Sassuolo",
+     "a": "Lazio",
+     "played": 8,
+     "s_mod": -0.069,
+     "s": -0.295,
+     "line": 0.5,
+     "s_mkt": -0.574,
+     "e": -0.279
+    },
+    {
+     "date": "2026-10-27",
+     "h": "Torino",
+     "a": "Como",
+     "played": 8,
+     "s_mod": -0.691,
+     "s": -0.579,
+     "line": 0.75,
+     "s_mkt": -0.872,
+     "e": -0.293
+    },
+    {
+     "date": "2026-10-28",
+     "h": "Milan",
+     "a": "Bologna",
+     "played": 8,
+     "s_mod": 0.537,
+     "s": 0.753,
+     "line": -0.75,
+     "s_mkt": 0.899,
+     "e": 0.146
+    },
+    {
+     "date": "2026-10-28",
+     "h": "Genoa",
+     "a": "Juventus",
+     "played": 8,
+     "s_mod": -0.726,
+     "s": -0.701,
+     "line": 0.75,
+     "s_mkt": -0.793,
+     "e": -0.092
+    },
+    {
+     "date": "2026-10-28",
+     "h": "Monza",
+     "a": "Napoli",
+     "played": 8,
+     "s_mod": -0.53,
+     "s": -0.703,
+     "line": 1.0,
+     "s_mkt": -1.123,
+     "e": -0.42
+    },
+    {
+     "date": "2026-10-28",
+     "h": "Parma",
+     "a": "Udinese",
+     "played": 8,
+     "s_mod": -0.127,
+     "s": -0.272,
+     "line": 0.0,
+     "s_mkt": -0.041,
+     "e": 0.231
+    },
+    {
+     "date": "2026-10-28",
+     "h": "Venezia",
+     "a": "Inter",
+     "played": 8,
+     "s_mod": -1.472,
+     "s": -1.559,
+     "line": 1.5,
+     "s_mkt": -1.545,
+     "e": 0.014
+    },
+    {
+     "date": "2026-10-29",
+     "h": "Fiorentina",
+     "a": "Atalanta",
+     "played": 8,
+     "s_mod": -0.066,
+     "s": 0.152,
+     "line": -0.25,
+     "s_mkt": 0.219,
+     "e": 0.068
+    },
+    {
+     "date": "2026-10-29",
+     "h": "Frosinone",
+     "a": "Lecce",
+     "played": 8,
+     "s_mod": 0.397,
+     "s": 0.536,
+     "line": -0.75,
+     "s_mkt": 0.861,
+     "e": 0.325
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Milan",
+     "a": "Inter",
+     "played": 9,
+     "s_mod": -0.45,
+     "s": -0.304,
+     "line": 0.5,
+     "s_mkt": -0.509,
+     "e": -0.204
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Bologna",
+     "a": "Monza",
+     "played": 9,
+     "s_mod": 0.672,
+     "s": 0.755,
+     "line": -0.75,
+     "s_mkt": 0.918,
+     "e": 0.164
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Udinese",
+     "a": "Roma",
+     "played": 9,
+     "s_mod": -0.973,
+     "s": -0.937,
+     "line": 1.0,
+     "s_mkt": -1.201,
+     "e": -0.264
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Como",
+     "a": "Venezia",
+     "played": 9,
+     "s_mod": 1.188,
+     "s": 1.34,
+     "line": -1.5,
+     "s_mkt": 1.795,
+     "e": 0.456
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Frosinone",
+     "a": "Torino",
+     "played": 9,
+     "s_mod": 0.35,
+     "s": 0.428,
+     "line": -0.25,
+     "s_mkt": 0.38,
+     "e": -0.048
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Juventus",
+     "a": "Napoli",
+     "played": 9,
+     "s_mod": 0.206,
+     "s": 0.138,
+     "line": -0.25,
+     "s_mkt": 0.337,
+     "e": 0.199
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Lazio",
+     "a": "Cagliari",
+     "played": 9,
+     "s_mod": 0.811,
+     "s": 0.968,
+     "line": -1.0,
+     "s_mkt": 1.134,
+     "e": 0.166
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Lecce",
+     "a": "Genoa",
+     "played": 9,
+     "s_mod": -0.029,
+     "s": -0.283,
+     "line": 0.25,
+     "s_mkt": -0.214,
+     "e": 0.068
+    },
+    {
+     "date": "2026-11-02",
+     "h": "Atalanta",
+     "a": "Parma",
+     "played": 9,
+     "s_mod": 0.993,
+     "s": 0.971,
+     "line": -1.25,
+     "s_mkt": 1.435,
+     "e": 0.464
+    },
+    {
+     "date": "2026-11-02",
+     "h": "Sassuolo",
+     "a": "Fiorentina",
+     "played": 9,
+     "s_mod": 0.078,
+     "s": -0.225,
+     "line": 0.25,
+     "s_mkt": -0.271,
+     "e": -0.046
+    },
+    {
+     "date": "2026-11-06",
+     "h": "Venezia",
+     "a": "Udinese",
+     "played": 10,
+     "s_mod": 0.157,
+     "s": 0.122,
+     "line": -0.25,
+     "s_mkt": 0.233,
+     "e": 0.111
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Roma",
+     "a": "Sassuolo",
+     "played": 10,
+     "s_mod": 1.548,
+     "s": 1.693,
+     "line": -1.5,
+     "s_mkt": 1.761,
+     "e": 0.068
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Cagliari",
+     "a": "Frosinone",
+     "played": 10,
+     "s_mod": -0.158,
+     "s": -0.291,
+     "line": 0.25,
+     "s_mkt": -0.389,
+     "e": -0.098
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Parma",
+     "a": "Bologna",
+     "played": 10,
+     "s_mod": -0.555,
+     "s": -0.691,
+     "line": 0.75,
+     "s_mkt": -0.854,
+     "e": -0.164
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Torino",
+     "a": "Lecce",
+     "played": 10,
+     "s_mod": 0.408,
+     "s": 0.627,
+     "line": -0.75,
+     "s_mkt": 0.85,
+     "e": 0.223
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Fiorentina",
+     "a": "Juventus",
+     "played": 10,
+     "s_mod": -0.444,
+     "s": -0.463,
+     "line": 0.25,
+     "s_mkt": -0.316,
+     "e": 0.147
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Genoa",
+     "a": "Milan",
+     "played": 10,
+     "s_mod": -0.511,
+     "s": -0.555,
+     "line": 0.5,
+     "s_mkt": -0.582,
+     "e": -0.027
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Inter",
+     "a": "Como",
+     "played": 10,
+     "s_mod": 0.625,
+     "s": 0.49,
+     "line": -0.25,
+     "s_mkt": 0.423,
+     "e": -0.067
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Monza",
+     "a": "Atalanta",
+     "played": 10,
+     "s_mod": -0.249,
+     "s": -0.488,
+     "line": 0.5,
+     "s_mkt": -0.73,
+     "e": -0.241
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Napoli",
+     "a": "Lazio",
+     "played": 10,
+     "s_mod": 0.438,
+     "s": 0.334,
+     "line": -0.25,
+     "s_mkt": 0.421,
+     "e": 0.087
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Como",
+     "a": "Cagliari",
+     "played": 11,
+     "s_mod": 1.164,
+     "s": 1.42,
+     "line": -1.75,
+     "s_mkt": 1.864,
+     "e": 0.444
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Lazio",
+     "a": "Lecce",
+     "played": 11,
+     "s_mod": 0.96,
+     "s": 1.374,
+     "line": -1.0,
+     "s_mkt": 1.164,
+     "e": -0.209
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Napoli",
+     "a": "Torino",
+     "played": 11,
+     "s_mod": 1.025,
+     "s": 1.048,
+     "line": -1.0,
+     "s_mkt": 1.025,
+     "e": -0.023
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Parma",
+     "a": "Roma",
+     "played": 11,
+     "s_mod": -1.32,
+     "s": -1.554,
+     "line": 1.75,
+     "s_mkt": -2.002,
+     "e": -0.448
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Milan",
+     "a": "Frosinone",
+     "played": 11,
+     "s_mod": 0.899,
+     "s": 0.872,
+     "line": -1.0,
+     "s_mkt": 0.971,
+     "e": 0.098
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Atalanta",
+     "a": "Inter",
+     "played": 11,
+     "s_mod": -1.081,
+     "s": -1.083,
+     "line": 1.0,
+     "s_mkt": -1.125,
+     "e": -0.042
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Bologna",
+     "a": "Udinese",
+     "played": 11,
+     "s_mod": 0.708,
+     "s": 0.833,
+     "line": -0.75,
+     "s_mkt": 0.74,
+     "e": -0.093
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Juventus",
+     "a": "Venezia",
+     "played": 11,
+     "s_mod": 1.011,
+     "s": 1.278,
+     "line": -1.25,
+     "s_mkt": 1.359,
+     "e": 0.081
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Sassuolo",
+     "a": "Genoa",
+     "played": 11,
+     "s_mod": 0.069,
+     "s": -0.199,
+     "line": 0.0,
+     "s_mkt": 0.022,
+     "e": 0.221
+    },
+    {
+     "date": "2026-11-23",
+     "h": "Monza",
+     "a": "Fiorentina",
+     "played": 11,
+     "s_mod": -0.137,
+     "s": -0.62,
+     "line": 0.5,
+     "s_mkt": -0.581,
+     "e": 0.04
+    },
+    {
+     "date": "2026-11-27",
+     "h": "Venezia",
+     "a": "Bologna",
+     "played": 12,
+     "s_mod": -0.329,
+     "s": -0.43,
+     "line": 0.0,
+     "s_mkt": -0.145,
+     "e": 0.285
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Frosinone",
+     "a": "Parma",
+     "played": 12,
+     "s_mod": 0.806,
+     "s": 1.301,
+     "line": -1.25,
+     "s_mkt": 1.556,
+     "e": 0.255
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Inter",
+     "a": "Genoa",
+     "played": 12,
+     "s_mod": 1.602,
+     "s": 1.658,
+     "line": -1.75,
+     "s_mkt": 1.98,
+     "e": 0.322
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Torino",
+     "a": "Lazio",
+     "played": 12,
+     "s_mod": -0.457,
+     "s": -0.482,
+     "line": 0.25,
+     "s_mkt": -0.483,
+     "e": -0.0
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Roma",
+     "a": "Monza",
+     "played": 12,
+     "s_mod": 1.544,
+     "s": 1.928,
+     "line": -1.75,
+     "s_mkt": 1.926,
+     "e": -0.003
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Como",
+     "a": "Juventus",
+     "played": 12,
+     "s_mod": 0.2,
+     "s": 0.392,
+     "line": -0.5,
+     "s_mkt": 0.659,
+     "e": 0.266
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Sassuolo",
+     "a": "Napoli",
+     "played": 12,
+     "s_mod": -0.773,
+     "s": -1.065,
+     "line": 0.75,
+     "s_mkt": -0.906,
+     "e": 0.159
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Udinese",
+     "a": "Fiorentina",
+     "played": 12,
+     "s_mod": -0.052,
+     "s": -0.361,
+     "line": 0.5,
+     "s_mkt": -0.475,
+     "e": -0.114
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Cagliari",
+     "a": "Milan",
+     "played": 12,
+     "s_mod": -0.692,
+     "s": -0.982,
+     "line": 0.75,
+     "s_mkt": -0.893,
+     "e": 0.09
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Lecce",
+     "a": "Atalanta",
+     "played": 12,
+     "s_mod": -0.562,
+     "s": -0.756,
+     "line": 0.5,
+     "s_mkt": -0.805,
+     "e": -0.049
+    },
+    {
+     "date": "2026-12-04",
+     "h": "Bologna",
+     "a": "Roma",
+     "played": 13,
+     "s_mod": -0.532,
+     "s": -0.754,
+     "line": 0.5,
+     "s_mkt": -0.629,
+     "e": 0.125
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Frosinone",
+     "a": "Inter",
+     "played": 13,
+     "s_mod": -1.38,
+     "s": -1.338,
+     "line": 1.25,
+     "s_mkt": -1.392,
+     "e": -0.053
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Monza",
+     "a": "Como",
+     "played": 13,
+     "s_mod": -0.807,
+     "s": -1.504,
+     "line": 1.25,
+     "s_mkt": -1.353,
+     "e": 0.151
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Napoli",
+     "a": "Lecce",
+     "played": 13,
+     "s_mod": 1.201,
+     "s": 1.469,
+     "line": -1.5,
+     "s_mkt": 1.624,
+     "e": 0.155
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Milan",
+     "a": "Parma",
+     "played": 13,
+     "s_mod": 1.354,
+     "s": 1.912,
+     "line": -1.5,
+     "s_mkt": 1.769,
+     "e": -0.144
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Genoa",
+     "a": "Torino",
+     "played": 13,
+     "s_mod": 0.275,
+     "s": 0.072,
+     "line": -0.25,
+     "s_mkt": 0.328,
+     "e": 0.256
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Juventus",
+     "a": "Udinese",
+     "played": 13,
+     "s_mod": 0.999,
+     "s": 1.246,
+     "line": -1.0,
+     "s_mkt": 1.246,
+     "e": -0.0
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Lazio",
+     "a": "Atalanta",
+     "played": 13,
+     "s_mod": 0.507,
+     "s": 0.61,
+     "line": -0.5,
+     "s_mkt": 0.578,
+     "e": -0.032
+    },
+    {
+     "date": "2026-12-07",
+     "h": "Fiorentina",
+     "a": "Cagliari",
+     "played": 13,
+     "s_mod": 0.499,
+     "s": 0.815,
+     "line": -0.75,
+     "s_mkt": 0.882,
+     "e": 0.067
+    },
+    {
+     "date": "2026-12-07",
+     "h": "Venezia",
+     "a": "Sassuolo",
+     "played": 13,
+     "s_mod": 0.246,
+     "s": 0.26,
+     "line": -0.25,
+     "s_mkt": 0.304,
+     "e": 0.043
+    }
+   ]
+  },
+  "Bundesliga": {
+   "teams": {
+    "9905": {
+     "name": "Mainz 05",
+     "o": 0.3942,
+     "n": 6
+    },
+    "9810": {
+     "name": "Eintracht Frankfurt",
+     "o": 0.2239,
+     "n": 6
+    },
+    "8178": {
+     "name": "Bayer Leverkusen",
+     "o": 0.1432,
+     "n": 6
+    },
+    "9789": {
+     "name": "Borussia Dortmund",
+     "o": 0.0837,
+     "n": 6
+    },
+    "9823": {
+     "name": "Bayern München",
+     "o": 0.0297,
+     "n": 6
+    },
+    "8697": {
+     "name": "Werder Bremen",
+     "o": 0.0076,
+     "n": 6
+    },
+    "9790": {
+     "name": "Hamburger SV",
+     "o": -0.0191,
+     "n": 6
+    },
+    "9788": {
+     "name": "Borussia Mönchengladbach",
+     "o": -0.0238,
+     "n": 6
+    },
+    "8358": {
+     "name": "Freiburg",
+     "o": -0.0324,
+     "n": 6
+    },
+    "10189": {
+     "name": "Schalke 04",
+     "o": -0.0346,
+     "n": 6
+    },
+    "8460": {
+     "name": "Paderborn",
+     "o": -0.0448,
+     "n": 6
+    },
+    "10269": {
+     "name": "VfB Stuttgart",
+     "o": -0.0627,
+     "n": 6
+    },
+    "8232": {
+     "name": "Elversberg",
+     "o": -0.0627,
+     "n": 6
+    },
+    "8406": {
+     "name": "Augsburg",
+     "o": -0.0792,
+     "n": 6
+    },
+    "8226": {
+     "name": "Hoffenheim",
+     "o": -0.0831,
+     "n": 6
+    },
+    "178475": {
+     "name": "RB Leipzig",
+     "o": -0.1012,
+     "n": 6
+    },
+    "8722": {
+     "name": "1. FC Köln",
+     "o": -0.1458,
+     "n": 6
+    },
+    "8149": {
+     "name": "Union Berlin",
+     "o": -0.1927,
+     "n": 6
+    }
+   },
+   "matches": 108,
+   "learnable": 54,
+   "learned": 54,
+   "log": [
+    {
+     "date": "2026-10-17",
+     "h": "Hamburger SV",
+     "a": "VfB Stuttgart",
+     "played": 5,
+     "s_mod": -0.571,
+     "s": -0.571
+    },
+    {
+     "date": "2026-10-17",
+     "h": "Schalke 04",
+     "a": "Mainz 05",
+     "played": 5,
+     "s_mod": -0.281,
+     "s": -0.281
+    },
+    {
+     "date": "2026-10-17",
+     "h": "Union Berlin",
+     "a": "Borussia Dortmund",
+     "played": 5,
+     "s_mod": -0.723,
+     "s": -0.723
+    },
+    {
+     "date": "2026-10-17",
+     "h": "Werder Bremen",
+     "a": "Paderborn",
+     "played": 5,
+     "s_mod": 0.627,
+     "s": 0.627
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Bayer Leverkusen",
+     "a": "Freiburg",
+     "played": 5,
+     "s_mod": 0.473,
+     "s": 0.473
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Borussia Mönchengladbach",
+     "a": "Hoffenheim",
+     "played": 5,
+     "s_mod": -0.244,
+     "s": -0.244
+    },
+    {
+     "date": "2026-10-23",
+     "h": "VfB Stuttgart",
+     "a": "Borussia Mönchengladbach",
+     "played": 6,
+     "s_mod": 1.309,
+     "s": 1.309,
+     "line": -1.5,
+     "s_mkt": 1.716,
+     "e": 0.407
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Augsburg",
+     "a": "Union Berlin",
+     "played": 6,
+     "s_mod": 0.402,
+     "s": 0.402,
+     "line": -0.75,
+     "s_mkt": 0.922,
+     "e": 0.52
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Borussia Dortmund",
+     "a": "Eintracht Frankfurt",
+     "played": 6,
+     "s_mod": 1.313,
+     "s": 1.313,
+     "line": -1.25,
+     "s_mkt": 1.513,
+     "e": 0.2
+    },
+    {
+     "date": "2026-10-24",
+     "h": "1. FC Köln",
+     "a": "Schalke 04",
+     "played": 6,
+     "s_mod": 0.627,
+     "s": 0.627,
+     "line": -0.5,
+     "s_mkt": 0.402,
+     "e": -0.225
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Mainz 05",
+     "a": "Werder Bremen",
+     "played": 6,
+     "s_mod": 0.646,
+     "s": 0.646,
+     "line": -0.75,
+     "s_mkt": 0.875,
+     "e": 0.229
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Paderborn",
+     "a": "Hamburger SV",
+     "played": 6,
+     "s_mod": 0.263,
+     "s": 0.263,
+     "line": -0.25,
+     "s_mkt": 0.367,
+     "e": 0.104
+    },
+    {
+     "date": "2026-10-24",
+     "h": "RB Leipzig",
+     "a": "Elversberg",
+     "played": 6,
+     "s_mod": 1.559,
+     "s": 1.559,
+     "line": -1.0,
+     "s_mkt": 1.234,
+     "e": -0.325
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Freiburg",
+     "a": "Bayern München",
+     "played": 6,
+     "s_mod": -0.797,
+     "s": -0.797,
+     "line": 1.25,
+     "s_mkt": -1.435,
+     "e": -0.638
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Hoffenheim",
+     "a": "Bayer Leverkusen",
+     "played": 6,
+     "s_mod": -0.127,
+     "s": -0.127,
+     "line": 0.25,
+     "s_mkt": -0.449,
+     "e": -0.322
+    },
+    {
+     "date": "2026-10-30",
+     "h": "Elversberg",
+     "a": "Mainz 05",
+     "played": 7,
+     "s_mod": -0.279,
+     "s": -0.255,
+     "line": 0.5,
+     "s_mkt": -0.653,
+     "e": -0.398
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Augsburg",
+     "a": "Freiburg",
+     "played": 7,
+     "s_mod": -0.234,
+     "s": 0.055,
+     "line": 0.0,
+     "s_mkt": -0.056,
+     "e": -0.112
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Bayer Leverkusen",
+     "a": "VfB Stuttgart",
+     "played": 7,
+     "s_mod": 0.651,
+     "s": 0.63,
+     "line": -0.75,
+     "s_mkt": 0.977,
+     "e": 0.347
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Bayern München",
+     "a": "Borussia Dortmund",
+     "played": 7,
+     "s_mod": 1.079,
+     "s": 1.189,
+     "line": -1.75,
+     "s_mkt": 1.81,
+     "e": 0.622
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Borussia Mönchengladbach",
+     "a": "Paderborn",
+     "played": 7,
+     "s_mod": 0.473,
+     "s": 0.345,
+     "line": -0.25,
+     "s_mkt": 0.379,
+     "e": 0.034
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Schalke 04",
+     "a": "RB Leipzig",
+     "played": 7,
+     "s_mod": -0.664,
+     "s": -0.527,
+     "line": 0.5,
+     "s_mkt": -0.71,
+     "e": -0.183
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Werder Bremen",
+     "a": "Hoffenheim",
+     "played": 7,
+     "s_mod": -0.181,
+     "s": -0.158,
+     "line": -0.25,
+     "s_mkt": 0.206,
+     "e": 0.364
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Eintracht Frankfurt",
+     "a": "Hamburger SV",
+     "played": 7,
+     "s_mod": 0.64,
+     "s": 0.616,
+     "line": -1.25,
+     "s_mkt": 1.299,
+     "e": 0.683
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Union Berlin",
+     "a": "1. FC Köln",
+     "played": 7,
+     "s_mod": 0.09,
+     "s": 0.016,
+     "line": 0.0,
+     "s_mkt": -0.035,
+     "e": -0.052
+    },
+    {
+     "date": "2026-11-06",
+     "h": "Hamburger SV",
+     "a": "Borussia Mönchengladbach",
+     "played": 8,
+     "s_mod": 0.101,
+     "s": -0.002,
+     "line": -0.25,
+     "s_mkt": 0.2,
+     "e": 0.202
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Borussia Dortmund",
+     "a": "Elversberg",
+     "played": 8,
+     "s_mod": 1.46,
+     "s": 1.373,
+     "line": -1.5,
+     "s_mkt": 1.644,
+     "e": 0.271
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Mainz 05",
+     "a": "Bayern München",
+     "played": 8,
+     "s_mod": -1.488,
+     "s": -1.646,
+     "line": 2.0,
+     "s_mkt": -2.024,
+     "e": -0.378
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Paderborn",
+     "a": "Eintracht Frankfurt",
+     "played": 8,
+     "s_mod": 0.13,
+     "s": 0.027,
+     "line": 0.25,
+     "s_mkt": -0.29,
+     "e": -0.317
+    },
+    {
+     "date": "2026-11-07",
+     "h": "RB Leipzig",
+     "a": "Augsburg",
+     "played": 8,
+     "s_mod": 1.458,
+     "s": 1.321,
+     "line": -1.5,
+     "s_mkt": 1.521,
+     "e": 0.201
+    },
+    {
+     "date": "2026-11-07",
+     "h": "VfB Stuttgart",
+     "a": "Werder Bremen",
+     "played": 8,
+     "s_mod": 0.896,
+     "s": 0.877,
+     "line": -0.5,
+     "s_mkt": 0.711,
+     "e": -0.166
+    },
+    {
+     "date": "2026-11-08",
+     "h": "1. FC Köln",
+     "a": "Bayer Leverkusen",
+     "played": 8,
+     "s_mod": -0.297,
+     "s": -0.508,
+     "line": 0.75,
+     "s_mkt": -0.921,
+     "e": -0.414
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Freiburg",
+     "a": "Union Berlin",
+     "played": 8,
+     "s_mod": 1.01,
+     "s": 1.021,
+     "line": -1.25,
+     "s_mkt": 1.256,
+     "e": 0.234
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Hoffenheim",
+     "a": "Schalke 04",
+     "played": 8,
+     "s_mod": 1.128,
+     "s": 0.946,
+     "line": -1.0,
+     "s_mkt": 1.194,
+     "e": 0.247
+    },
+    {
+     "date": "2026-11-20",
+     "h": "Bayern München",
+     "a": "1. FC Köln",
+     "played": 9,
+     "s_mod": 2.435,
+     "s": 2.991,
+     "line": -3.0,
+     "s_mkt": 2.981,
+     "e": -0.011
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Bayer Leverkusen",
+     "a": "Paderborn",
+     "played": 9,
+     "s_mod": 1.382,
+     "s": 1.715,
+     "line": -1.75,
+     "s_mkt": 1.817,
+     "e": 0.102
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Borussia Mönchengladbach",
+     "a": "Borussia Dortmund",
+     "played": 9,
+     "s_mod": -0.733,
+     "s": -0.839,
+     "line": 0.75,
+     "s_mkt": -0.919,
+     "e": -0.08
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Eintracht Frankfurt",
+     "a": "Hoffenheim",
+     "played": 9,
+     "s_mod": -0.163,
+     "s": 0.147,
+     "line": 0.0,
+     "s_mkt": -0.018,
+     "e": -0.165
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Elversberg",
+     "a": "Freiburg",
+     "played": 9,
+     "s_mod": -0.462,
+     "s": -0.475,
+     "line": 0.5,
+     "s_mkt": -0.47,
+     "e": 0.006
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Schalke 04",
+     "a": "VfB Stuttgart",
+     "played": 9,
+     "s_mod": -0.504,
+     "s": -0.529,
+     "line": 0.5,
+     "s_mkt": -0.541,
+     "e": -0.012
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Union Berlin",
+     "a": "RB Leipzig",
+     "played": 9,
+     "s_mod": -0.836,
+     "s": -1.052,
+     "line": 1.25,
+     "s_mkt": -1.349,
+     "e": -0.297
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Augsburg",
+     "a": "Mainz 05",
+     "played": 9,
+     "s_mod": 0.304,
+     "s": 0.294,
+     "line": 0.25,
+     "s_mkt": -0.239,
+     "e": -0.532
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Werder Bremen",
+     "a": "Hamburger SV",
+     "played": 9,
+     "s_mod": 0.791,
+     "s": 1.012,
+     "line": -1.0,
+     "s_mkt": 1.073,
+     "e": 0.061
+    },
+    {
+     "date": "2026-11-27",
+     "h": "Werder Bremen",
+     "a": "Borussia Mönchengladbach",
+     "played": 10,
+     "s_mod": 0.828,
+     "s": 1.082,
+     "line": -0.75,
+     "s_mkt": 0.913,
+     "e": -0.169
+    },
+    {
+     "date": "2026-11-28",
+     "h": "1. FC Köln",
+     "a": "Elversberg",
+     "played": 10,
+     "s_mod": 0.581,
+     "s": 0.522,
+     "line": -0.5,
+     "s_mkt": 0.491,
+     "e": -0.031
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Hamburger SV",
+     "a": "Bayern München",
+     "played": 10,
+     "s_mod": -1.981,
+     "s": -2.549,
+     "line": 1.5,
+     "s_mkt": -1.474,
+     "e": 1.075
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Mainz 05",
+     "a": "Union Berlin",
+     "played": 10,
+     "s_mod": 0.761,
+     "s": 1.232,
+     "line": -1.25,
+     "s_mkt": 1.407,
+     "e": 0.176
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Paderborn",
+     "a": "Schalke 04",
+     "played": 10,
+     "s_mod": 0.197,
+     "s": 0.164,
+     "line": 0.0,
+     "s_mkt": -0.099,
+     "e": -0.263
+    },
+    {
+     "date": "2026-11-28",
+     "h": "VfB Stuttgart",
+     "a": "Eintracht Frankfurt",
+     "played": 10,
+     "s_mod": 0.989,
+     "s": 0.807,
+     "line": -0.75,
+     "s_mkt": 0.707,
+     "e": -0.099
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Borussia Dortmund",
+     "a": "Bayer Leverkusen",
+     "played": 10,
+     "s_mod": 0.498,
+     "s": 0.184,
+     "line": -0.25,
+     "s_mkt": 0.407,
+     "e": 0.223
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Freiburg",
+     "a": "RB Leipzig",
+     "played": 10,
+     "s_mod": 0.031,
+     "s": -0.132,
+     "line": 0.0,
+     "s_mkt": 0.009,
+     "e": 0.141
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Hoffenheim",
+     "a": "Augsburg",
+     "played": 10,
+     "s_mod": 0.733,
+     "s": 0.746,
+     "line": -0.75,
+     "s_mkt": 0.714,
+     "e": -0.032
+    },
+    {
+     "date": "2026-12-04",
+     "h": "Bayern München",
+     "a": "Paderborn",
+     "played": 11,
+     "s_mod": 2.478,
+     "s": 2.769,
+     "line": -2.25,
+     "s_mkt": 2.336,
+     "e": -0.433
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Augsburg",
+     "a": "1. FC Köln",
+     "played": 11,
+     "s_mod": 0.439,
+     "s": 0.518,
+     "line": -0.5,
+     "s_mkt": 0.494,
+     "e": -0.024
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Bayer Leverkusen",
+     "a": "Borussia Mönchengladbach",
+     "played": 11,
+     "s_mod": 1.677,
+     "s": 2.039,
+     "line": -1.5,
+     "s_mkt": 1.649,
+     "e": -0.39
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Eintracht Frankfurt",
+     "a": "Werder Bremen",
+     "played": 11,
+     "s_mod": 0.203,
+     "s": 0.339,
+     "line": -0.5,
+     "s_mkt": 0.5,
+     "e": 0.161
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Freiburg",
+     "a": "Hoffenheim",
+     "played": 11,
+     "s_mod": 0.626,
+     "s": 0.663,
+     "line": -0.5,
+     "s_mkt": 0.69,
+     "e": 0.027
+    },
+    {
+     "date": "2026-12-05",
+     "h": "RB Leipzig",
+     "a": "Mainz 05",
+     "played": 11,
+     "s_mod": 1.573,
+     "s": 1.388,
+     "line": -0.75,
+     "s_mkt": 0.768,
+     "e": -0.62
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Union Berlin",
+     "a": "Hamburger SV",
+     "played": 11,
+     "s_mod": 0.112,
+     "s": -0.315,
+     "line": -0.25,
+     "s_mkt": 0.192,
+     "e": 0.507
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Elversberg",
+     "a": "VfB Stuttgart",
+     "played": 11,
+     "s_mod": -0.403,
+     "s": -0.432,
+     "line": 0.5,
+     "s_mkt": -0.374,
+     "e": 0.057
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Schalke 04",
+     "a": "Borussia Dortmund",
+     "played": 11,
+     "s_mod": -0.786,
+     "s": -0.813,
+     "line": 0.75,
+     "s_mkt": -0.996,
+     "e": -0.183
+    }
+   ]
+  },
+  "Ligue1": {
+   "teams": {
+    "9847": {
+     "name": "Paris Saint-Germain",
+     "o": 0.5798,
+     "n": 7
+    },
+    "9829": {
+     "name": "Monaco",
+     "o": 0.3262,
+     "n": 7
+    },
+    "9831": {
+     "name": "Nice",
+     "o": 0.2727,
+     "n": 7
+    },
+    "6379": {
+     "name": "Paris FC",
+     "o": 0.2596,
+     "n": 7
+    },
+    "9851": {
+     "name": "Rennes",
+     "o": 0.2138,
+     "n": 7
+    },
+    "8592": {
+     "name": "Marseille",
+     "o": 0.1013,
+     "n": 7
+    },
+    "9941": {
+     "name": "Toulouse",
+     "o": 0.0391,
+     "n": 7
+    },
+    "9848": {
+     "name": "Strasbourg",
+     "o": 0.0113,
+     "n": 7
+    },
+    "8639": {
+     "name": "Lille",
+     "o": -0.0196,
+     "n": 7
+    },
+    "9748": {
+     "name": "Lyon",
+     "o": -0.0681,
+     "n": 7
+    },
+    "8521": {
+     "name": "Brest",
+     "o": -0.1446,
+     "n": 7
+    },
+    "8689": {
+     "name": "Lorient",
+     "o": -0.1587,
+     "n": 7
+    },
+    "8682": {
+     "name": "Le Mans",
+     "o": -0.1608,
+     "n": 7
+    },
+    "8588": {
+     "name": "Lens",
+     "o": -0.1621,
+     "n": 7
+    },
+    "10242": {
+     "name": "Troyes",
+     "o": -0.2061,
+     "n": 7
+    },
+    "8121": {
+     "name": "Angers",
+     "o": -0.2365,
+     "n": 7
+    },
+    "8583": {
+     "name": "Auxerre",
+     "o": -0.2984,
+     "n": 7
+    },
+    "9746": {
+     "name": "Le Havre",
+     "o": -0.349,
+     "n": 7
+    }
+   },
+   "matches": 117,
+   "learnable": 63,
+   "learned": 63,
+   "log": [
+    {
+     "date": "2026-10-17",
+     "h": "Troyes",
+     "a": "Lens",
+     "played": 6,
+     "s_mod": -0.741,
+     "s": -0.741,
+     "line": 0.5,
+     "s_mkt": -0.758,
+     "e": -0.017
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Angers",
+     "a": "Marseille",
+     "played": 6,
+     "s_mod": -0.421,
+     "s": -0.421,
+     "line": 0.5,
+     "s_mkt": -0.739,
+     "e": -0.318
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Le Havre",
+     "a": "Auxerre",
+     "played": 6,
+     "s_mod": 0.43,
+     "s": 0.43,
+     "line": -0.25,
+     "s_mkt": 0.249,
+     "e": -0.181
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Lorient",
+     "a": "Monaco",
+     "played": 6,
+     "s_mod": -0.061,
+     "s": -0.061,
+     "line": 0.5,
+     "s_mkt": -0.562,
+     "e": -0.501
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Lyon",
+     "a": "Nice",
+     "played": 6,
+     "s_mod": 1.009,
+     "s": 1.009,
+     "line": -0.5,
+     "s_mkt": 0.567,
+     "e": -0.442
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Paris FC",
+     "a": "Rennes",
+     "played": 6,
+     "s_mod": 0.371,
+     "s": 0.371,
+     "line": -0.25,
+     "s_mkt": 0.449,
+     "e": 0.078
+    },
+    {
+     "date": "2026-10-23",
+     "h": "Brest",
+     "a": "Nice",
+     "played": 7,
+     "s_mod": 0.667,
+     "s": 0.598,
+     "line": -0.25,
+     "s_mkt": 0.178,
+     "e": -0.42
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Lens",
+     "a": "Paris FC",
+     "played": 7,
+     "s_mod": 0.565,
+     "s": 0.55,
+     "line": -0.25,
+     "s_mkt": 0.224,
+     "e": -0.326
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Angers",
+     "a": "Lorient",
+     "played": 7,
+     "s_mod": -0.194,
+     "s": -0.148,
+     "line": 0.25,
+     "s_mkt": -0.292,
+     "e": -0.144
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Auxerre",
+     "a": "Le Mans",
+     "played": 7,
+     "s_mod": 0.379,
+     "s": 0.467,
+     "line": -0.25,
+     "s_mkt": 0.384,
+     "e": -0.083
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Marseille",
+     "a": "Le Havre",
+     "played": 7,
+     "s_mod": 0.729,
+     "s": 0.854,
+     "line": -1.25,
+     "s_mkt": 1.402,
+     "e": 0.549
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Monaco",
+     "a": "Lille",
+     "played": 7,
+     "s_mod": 0.104,
+     "s": 0.271,
+     "line": -0.5,
+     "s_mkt": 0.661,
+     "e": 0.39
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Rennes",
+     "a": "Strasbourg",
+     "played": 7,
+     "s_mod": 0.501,
+     "s": 0.583,
+     "line": -0.75,
+     "s_mkt": 0.728,
+     "e": 0.145
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Toulouse",
+     "a": "Troyes",
+     "played": 7,
+     "s_mod": 0.758,
+     "s": 0.805,
+     "line": -1.0,
+     "s_mkt": 1.091,
+     "e": 0.286
+    },
+    {
+     "date": "2026-10-26",
+     "h": "Paris Saint-Germain",
+     "a": "Lyon",
+     "played": 7,
+     "s_mod": 0.924,
+     "s": 1.136,
+     "line": -1.5,
+     "s_mkt": 1.747,
+     "e": 0.611
+    },
+    {
+     "date": "2026-10-30",
+     "h": "Le Havre",
+     "a": "Paris Saint-Germain",
+     "played": 8,
+     "s_mod": -0.936,
+     "s": -1.373,
+     "line": 1.5,
+     "s_mkt": -1.65,
+     "e": -0.277
+    },
+    {
+     "date": "2026-10-30",
+     "h": "Lille",
+     "a": "Lens",
+     "played": 8,
+     "s_mod": 0.08,
+     "s": 0.018,
+     "line": 0.0,
+     "s_mkt": -0.023,
+     "e": -0.041
+    },
+    {
+     "date": "2026-10-30",
+     "h": "Nice",
+     "a": "Rennes",
+     "played": 8,
+     "s_mod": -0.245,
+     "s": -0.046,
+     "line": 0.0,
+     "s_mkt": -0.017,
+     "e": 0.03
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Troyes",
+     "a": "Le Mans",
+     "played": 8,
+     "s_mod": 0.257,
+     "s": 0.204,
+     "line": -0.25,
+     "s_mkt": 0.305,
+     "e": 0.102
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Lyon",
+     "a": "Angers",
+     "played": 8,
+     "s_mod": 1.112,
+     "s": 0.964,
+     "line": -1.25,
+     "s_mkt": 1.371,
+     "e": 0.407
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Marseille",
+     "a": "Toulouse",
+     "played": 8,
+     "s_mod": 0.473,
+     "s": 0.575,
+     "line": -0.5,
+     "s_mkt": 0.631,
+     "e": 0.056
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Paris FC",
+     "a": "Monaco",
+     "played": 8,
+     "s_mod": 0.167,
+     "s": 0.045,
+     "line": 0.0,
+     "s_mkt": 0.087,
+     "e": 0.042
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Strasbourg",
+     "a": "Auxerre",
+     "played": 8,
+     "s_mod": 0.559,
+     "s": 0.397,
+     "line": -0.5,
+     "s_mkt": 0.635,
+     "e": 0.239
+    },
+    {
+     "date": "2026-11-02",
+     "h": "Lorient",
+     "a": "Brest",
+     "played": 8,
+     "s_mod": 0.185,
+     "s": 0.159,
+     "line": -0.25,
+     "s_mkt": 0.216,
+     "e": 0.057
+    },
+    {
+     "date": "2026-11-06",
+     "h": "Toulouse",
+     "a": "Strasbourg",
+     "played": 9,
+     "s_mod": 0.342,
+     "s": 0.521,
+     "line": -0.25,
+     "s_mkt": 0.318,
+     "e": -0.202
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Auxerre",
+     "a": "Paris FC",
+     "played": 9,
+     "s_mod": -0.468,
+     "s": -0.614,
+     "line": 0.75,
+     "s_mkt": -1.019,
+     "e": -0.405
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Paris Saint-Germain",
+     "a": "Troyes",
+     "played": 9,
+     "s_mod": 1.783,
+     "s": 2.157,
+     "line": -2.5,
+     "s_mkt": 2.658,
+     "e": 0.501
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Angers",
+     "a": "Nice",
+     "played": 9,
+     "s_mod": -0.11,
+     "s": -0.55,
+     "line": 0.5,
+     "s_mkt": -0.6,
+     "e": -0.05
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Brest",
+     "a": "Lyon",
+     "played": 9,
+     "s_mod": -0.156,
+     "s": -0.073,
+     "line": 0.0,
+     "s_mkt": -0.074,
+     "e": -0.002
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Le Havre",
+     "a": "Lorient",
+     "played": 9,
+     "s_mod": 0.137,
+     "s": -0.04,
+     "line": 0.25,
+     "s_mkt": -0.186,
+     "e": -0.146
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Le Mans",
+     "a": "Monaco",
+     "played": 9,
+     "s_mod": -0.461,
+     "s": -0.721,
+     "line": 0.75,
+     "s_mkt": -1.025,
+     "e": -0.303
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Rennes",
+     "a": "Lille",
+     "played": 9,
+     "s_mod": -0.108,
+     "s": 0.05,
+     "line": -0.25,
+     "s_mkt": 0.259,
+     "e": 0.209
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Lens",
+     "a": "Marseille",
+     "played": 9,
+     "s_mod": 0.563,
+     "s": 0.265,
+     "line": -0.25,
+     "s_mkt": 0.335,
+     "e": 0.07
+    },
+    {
+     "date": "2026-11-20",
+     "h": "Troyes",
+     "a": "Le Havre",
+     "played": 10,
+     "s_mod": 0.087,
+     "s": 0.2,
+     "line": -0.25,
+     "s_mkt": 0.35,
+     "e": 0.151
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Lens",
+     "a": "Toulouse",
+     "played": 10,
+     "s_mod": 0.587,
+     "s": 0.488,
+     "line": -0.25,
+     "s_mkt": 0.329,
+     "e": -0.159
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Lille",
+     "a": "Lyon",
+     "played": 10,
+     "s_mod": 0.248,
+     "s": 0.208,
+     "line": -0.25,
+     "s_mkt": 0.213,
+     "e": 0.005
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Monaco",
+     "a": "Auxerre",
+     "played": 10,
+     "s_mod": 0.856,
+     "s": 1.281,
+     "line": -1.25,
+     "s_mkt": 1.498,
+     "e": 0.218
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Nice",
+     "a": "Paris Saint-Germain",
+     "played": 10,
+     "s_mod": -1.04,
+     "s": -1.254,
+     "line": 1.25,
+     "s_mkt": -1.407,
+     "e": -0.154
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Strasbourg",
+     "a": "Brest",
+     "played": 10,
+     "s_mod": 0.108,
+     "s": 0.159,
+     "line": -0.25,
+     "s_mkt": 0.337,
+     "e": 0.178
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Lorient",
+     "a": "Rennes",
+     "played": 10,
+     "s_mod": 0.173,
+     "s": 0.073,
+     "line": 0.5,
+     "s_mkt": -0.541,
+     "e": -0.614
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Marseille",
+     "a": "Le Mans",
+     "played": 10,
+     "s_mod": 1.137,
+     "s": 1.474,
+     "line": -1.25,
+     "s_mkt": 1.237,
+     "e": -0.237
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Paris FC",
+     "a": "Angers",
+     "played": 10,
+     "s_mod": 1.176,
+     "s": 1.618,
+     "line": -1.5,
+     "s_mkt": 1.68,
+     "e": 0.062
+    },
+    {
+     "date": "2026-11-27",
+     "h": "Brest",
+     "a": "Paris FC",
+     "played": 11,
+     "s_mod": 0.0,
+     "s": -0.351,
+     "line": 0.25,
+     "s_mkt": -0.305,
+     "e": 0.046
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Angers",
+     "a": "Lens",
+     "played": 11,
+     "s_mod": -0.992,
+     "s": -1.148,
+     "line": 0.75,
+     "s_mkt": -0.904,
+     "e": 0.243
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Le Havre",
+     "a": "Strasbourg",
+     "played": 11,
+     "s_mod": 0.032,
+     "s": -0.311,
+     "line": 0.25,
+     "s_mkt": -0.452,
+     "e": -0.141
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Le Mans",
+     "a": "Lille",
+     "played": 11,
+     "s_mod": -0.387,
+     "s": -0.251,
+     "line": 0.5,
+     "s_mkt": -0.464,
+     "e": -0.212
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Nice",
+     "a": "Troyes",
+     "played": 11,
+     "s_mod": 0.357,
+     "s": 0.692,
+     "line": -0.75,
+     "s_mkt": 0.863,
+     "e": 0.171
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Paris Saint-Germain",
+     "a": "Lorient",
+     "played": 11,
+     "s_mod": 1.246,
+     "s": 1.925,
+     "line": -1.75,
+     "s_mkt": 1.956,
+     "e": 0.03
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Auxerre",
+     "a": "Marseille",
+     "played": 11,
+     "s_mod": -0.473,
+     "s": -0.818,
+     "line": 0.5,
+     "s_mkt": -0.739,
+     "e": 0.078
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Lyon",
+     "a": "Monaco",
+     "played": 11,
+     "s_mod": 0.498,
+     "s": -0.007,
+     "line": -0.25,
+     "s_mkt": 0.268,
+     "e": 0.275
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Toulouse",
+     "a": "Rennes",
+     "played": 11,
+     "s_mod": 0.283,
+     "s": 0.158,
+     "line": -0.25,
+     "s_mkt": 0.295,
+     "e": 0.137
+    },
+    {
+     "date": "2026-12-04",
+     "h": "Toulouse",
+     "a": "Paris Saint-Germain",
+     "played": 12,
+     "s_mod": -0.849,
+     "s": -1.22,
+     "line": 1.5,
+     "s_mkt": -1.56,
+     "e": -0.34
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Lens",
+     "a": "Le Havre",
+     "played": 12,
+     "s_mod": 1.351,
+     "s": 1.562,
+     "line": -1.5,
+     "s_mkt": 1.514,
+     "e": -0.048
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Lille",
+     "a": "Auxerre",
+     "played": 12,
+     "s_mod": 0.902,
+     "s": 0.926,
+     "line": -1.25,
+     "s_mkt": 1.435,
+     "e": 0.509
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Monaco",
+     "a": "Angers",
+     "played": 12,
+     "s_mod": 1.291,
+     "s": 1.749,
+     "line": -1.75,
+     "s_mkt": 1.958,
+     "e": 0.209
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Paris FC",
+     "a": "Le Mans",
+     "played": 12,
+     "s_mod": 0.883,
+     "s": 1.217,
+     "line": -1.25,
+     "s_mkt": 1.39,
+     "e": 0.173
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Strasbourg",
+     "a": "Lorient",
+     "played": 12,
+     "s_mod": 0.401,
+     "s": 0.653,
+     "line": -0.5,
+     "s_mkt": 0.489,
+     "e": -0.164
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Marseille",
+     "a": "Nice",
+     "played": 12,
+     "s_mod": 0.681,
+     "s": 0.576,
+     "line": -0.5,
+     "s_mkt": 0.443,
+     "e": -0.132
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Rennes",
+     "a": "Brest",
+     "played": 12,
+     "s_mod": 0.205,
+     "s": 0.497,
+     "line": -0.5,
+     "s_mkt": 0.63,
+     "e": 0.132
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Troyes",
+     "a": "Lyon",
+     "played": 12,
+     "s_mod": -0.356,
+     "s": -0.443,
+     "line": 0.5,
+     "s_mkt": -0.545,
+     "e": -0.102
+    }
+   ]
+  },
+  "PrimeiraLiga": {
+   "teams": {
+    "9772": {
+     "name": "Benfica",
+     "o": 0.5508,
+     "n": 7
+    },
+    "9773": {
+     "name": "FC Porto",
+     "o": 0.3373,
+     "n": 7
+    },
+    "10264": {
+     "name": "Braga",
+     "o": 0.2517,
+     "n": 7
+    },
+    "9768": {
+     "name": "Sporting CP",
+     "o": 0.1429,
+     "n": 7
+    },
+    "158085": {
+     "name": "Arouca",
+     "o": 0.1143,
+     "n": 7
+    },
+    "7842": {
+     "name": "Estoril",
+     "o": 0.0499,
+     "n": 6
+    },
+    "7841": {
+     "name": "Rio Ave",
+     "o": 0.0427,
+     "n": 7
+    },
+    "212821": {
+     "name": "Casa Pia AC",
+     "o": 0.023,
+     "n": 7
+    },
+    "1786": {
+     "name": "Académico Viseu",
+     "o": -0.0552,
+     "n": 7
+    },
+    "1074320": {
+     "name": "Estrela da Amadora",
+     "o": -0.0798,
+     "n": 7
+    },
+    "9780": {
+     "name": "Alverca",
+     "o": -0.0829,
+     "n": 7
+    },
+    "8348": {
+     "name": "Moreirense",
+     "o": -0.0904,
+     "n": 7
+    },
+    "1634": {
+     "name": "Famalicão",
+     "o": -0.1282,
+     "n": 7
+    },
+    "10212": {
+     "name": "Marítimo",
+     "o": -0.1317,
+     "n": 5
+    },
+    "7844": {
+     "name": "Vitória de Guimarães",
+     "o": -0.2046,
+     "n": 7
+    },
+    "9764": {
+     "name": "Gil Vicente",
+     "o": -0.224,
+     "n": 7
+    },
+    "10214": {
+     "name": "Nacional",
+     "o": -0.2342,
+     "n": 7
+    },
+    "1567": {
+     "name": "Santa Clara",
+     "o": -0.2815,
+     "n": 6
+    }
+   },
+   "matches": 116,
+   "learnable": 61,
+   "learned": 61,
+   "log": [
+    {
+     "date": "2026-09-19",
+     "h": "Sporting CP",
+     "a": "Arouca",
+     "played": 6,
+     "s_mod": 2.06,
+     "s": 2.06,
+     "line": -2.25,
+     "s_mkt": 2.268,
+     "e": 0.208
+    },
+    {
+     "date": "2026-09-20",
+     "h": "Estrela da Amadora",
+     "a": "Académico Viseu",
+     "played": 6,
+     "s_mod": 0.486,
+     "s": 0.486,
+     "line": -0.25,
+     "s_mkt": 0.346,
+     "e": -0.14
+    },
+    {
+     "date": "2026-09-20",
+     "h": "Estoril",
+     "a": "Casa Pia AC",
+     "played": 6,
+     "s_mod": 0.786,
+     "s": 0.786,
+     "line": -0.75,
+     "s_mkt": 0.868,
+     "e": 0.082
+    },
+    {
+     "date": "2026-09-20",
+     "h": "FC Porto",
+     "a": "Benfica",
+     "played": 6,
+     "s_mod": -0.09,
+     "s": -0.09,
+     "line": 0.0,
+     "s_mkt": -0.102,
+     "e": -0.012
+    },
+    {
+     "date": "2026-09-20",
+     "h": "Santa Clara",
+     "a": "Braga",
+     "played": 5,
+     "s_mod": -0.087,
+     "s": -0.087
+    },
+    {
+     "date": "2026-09-20",
+     "h": "Vitória de Guimarães",
+     "a": "Moreirense",
+     "played": 6,
+     "s_mod": 1.071,
+     "s": 1.071,
+     "line": -1.0,
+     "s_mkt": 1.183,
+     "e": 0.112
+    },
+    {
+     "date": "2026-10-09",
+     "h": "Braga",
+     "a": "Sporting CP",
+     "played": 6,
+     "s_mod": -0.193,
+     "s": -0.245,
+     "line": 0.25,
+     "s_mkt": -0.252,
+     "e": -0.007
+    },
+    {
+     "date": "2026-10-09",
+     "h": "Moreirense",
+     "a": "Gil Vicente",
+     "played": 6,
+     "s_mod": -0.47,
+     "s": -0.498,
+     "line": 0.25,
+     "s_mkt": -0.244,
+     "e": 0.254
+    },
+    {
+     "date": "2026-10-10",
+     "h": "Académico Viseu",
+     "a": "Estoril",
+     "played": 7,
+     "s_mod": 0.402,
+     "s": 0.416,
+     "line": -0.25,
+     "s_mkt": 0.412,
+     "e": -0.004
+    },
+    {
+     "date": "2026-10-10",
+     "h": "Casa Pia AC",
+     "a": "Santa Clara",
+     "played": 7,
+     "s_mod": -0.635,
+     "s": -0.656,
+     "line": 0.25,
+     "s_mkt": -0.407,
+     "e": 0.249
+    },
+    {
+     "date": "2026-10-10",
+     "h": "Marítimo",
+     "a": "FC Porto",
+     "played": 7,
+     "s_mod": -1.094,
+     "s": -1.091,
+     "line": 1.5,
+     "s_mkt": -1.638,
+     "e": -0.546
+    },
+    {
+     "date": "2026-10-11",
+     "h": "Arouca",
+     "a": "Estrela da Amadora",
+     "played": 7,
+     "s_mod": 0.179,
+     "s": 0.162,
+     "line": -0.25,
+     "s_mkt": 0.396,
+     "e": 0.234
+    },
+    {
+     "date": "2026-10-11",
+     "h": "Rio Ave",
+     "a": "Nacional",
+     "played": 7,
+     "s_mod": -0.068,
+     "s": -0.0,
+     "line": -0.25,
+     "s_mkt": 0.42,
+     "e": 0.421
+    },
+    {
+     "date": "2026-10-11",
+     "h": "Benfica",
+     "a": "Vitória de Guimarães",
+     "played": 7,
+     "s_mod": 1.351,
+     "s": 1.326,
+     "line": -1.75,
+     "s_mkt": 1.99,
+     "e": 0.664
+    },
+    {
+     "date": "2026-10-12",
+     "h": "Famalicão",
+     "a": "Alverca",
+     "played": 7,
+     "s_mod": 0.591,
+     "s": 0.659,
+     "line": -0.5,
+     "s_mkt": 0.623,
+     "e": -0.036
+    },
+    {
+     "date": "2026-10-19",
+     "h": "Braga",
+     "a": "Gil Vicente",
+     "played": 7,
+     "s_mod": 0.517,
+     "s": 0.579,
+     "line": -0.75,
+     "s_mkt": 0.782,
+     "e": 0.203
+    },
+    {
+     "date": "2026-10-23",
+     "h": "Vitória de Guimarães",
+     "a": "Marítimo",
+     "played": 8,
+     "s_mod": 0.759,
+     "s": 0.758,
+     "line": -1.0,
+     "s_mkt": 1.005,
+     "e": 0.248
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Alverca",
+     "a": "Arouca",
+     "played": 8,
+     "s_mod": 0.473,
+     "s": 0.508,
+     "line": -0.25,
+     "s_mkt": 0.324,
+     "e": -0.184
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Estrela da Amadora",
+     "a": "Casa Pia AC",
+     "played": 8,
+     "s_mod": 0.886,
+     "s": 0.751,
+     "line": -0.5,
+     "s_mkt": 0.72,
+     "e": -0.031
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Gil Vicente",
+     "a": "FC Porto",
+     "played": 8,
+     "s_mod": -0.54,
+     "s": -0.788,
+     "line": 1.25,
+     "s_mkt": -1.269,
+     "e": -0.481
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Estoril",
+     "a": "Moreirense",
+     "played": 8,
+     "s_mod": 0.484,
+     "s": 0.47,
+     "line": -0.5,
+     "s_mkt": 0.684,
+     "e": 0.214
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Nacional",
+     "a": "Braga",
+     "played": 8,
+     "s_mod": -0.802,
+     "s": -1.056,
+     "line": 1.0,
+     "s_mkt": -1.146,
+     "e": -0.09
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Rio Ave",
+     "a": "Famalicão",
+     "played": 8,
+     "s_mod": -0.411,
+     "s": -0.429,
+     "line": 0.25,
+     "s_mkt": -0.396,
+     "e": 0.033
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Sporting CP",
+     "a": "Académico Viseu",
+     "played": 8,
+     "s_mod": 1.789,
+     "s": 1.809,
+     "line": -1.75,
+     "s_mkt": 1.843,
+     "e": 0.034
+    },
+    {
+     "date": "2026-10-26",
+     "h": "Santa Clara",
+     "a": "Benfica",
+     "played": 8,
+     "s_mod": -0.572,
+     "s": -0.803,
+     "line": 1.25,
+     "s_mkt": -1.535,
+     "e": -0.732
+    },
+    {
+     "date": "2026-10-30",
+     "h": "Casa Pia AC",
+     "a": "Sporting CP",
+     "played": 9,
+     "s_mod": -1.505,
+     "s": -1.518,
+     "line": 1.5,
+     "s_mkt": -1.664,
+     "e": -0.146
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Moreirense",
+     "a": "Estrela da Amadora",
+     "played": 9,
+     "s_mod": 0.007,
+     "s": 0.09,
+     "line": 0.0,
+     "s_mkt": -0.144,
+     "e": -0.234
+    },
+    {
+     "date": "2026-10-31",
+     "h": "FC Porto",
+     "a": "Estoril",
+     "played": 9,
+     "s_mod": 1.906,
+     "s": 2.085,
+     "line": -2.25,
+     "s_mkt": 2.31,
+     "e": 0.225
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Académico Viseu",
+     "a": "Rio Ave",
+     "played": 9,
+     "s_mod": 0.879,
+     "s": 0.823,
+     "line": -0.5,
+     "s_mkt": 0.652,
+     "e": -0.171
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Arouca",
+     "a": "Nacional",
+     "played": 9,
+     "s_mod": 0.532,
+     "s": 0.812,
+     "line": -0.75,
+     "s_mkt": 0.987,
+     "e": 0.175
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Braga",
+     "a": "Famalicão",
+     "played": 9,
+     "s_mod": 0.609,
+     "s": 0.597,
+     "line": -0.75,
+     "s_mkt": 0.819,
+     "e": 0.222
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Marítimo",
+     "a": "Santa Clara",
+     "played": 9,
+     "s_mod": -0.376,
+     "s": -0.329,
+     "line": 0.25,
+     "s_mkt": -0.217,
+     "e": 0.112
+    },
+    {
+     "date": "2026-11-02",
+     "h": "Gil Vicente",
+     "a": "Vitória de Guimarães",
+     "played": 9,
+     "s_mod": 0.233,
+     "s": 0.074,
+     "line": 0.25,
+     "s_mkt": -0.18,
+     "e": -0.254
+    },
+    {
+     "date": "2026-11-02",
+     "h": "Benfica",
+     "a": "Alverca",
+     "played": 9,
+     "s_mod": 1.889,
+     "s": 2.246,
+     "line": -2.5,
+     "s_mkt": 2.588,
+     "e": 0.342
+    },
+    {
+     "date": "2026-11-06",
+     "h": "Famalicão",
+     "a": "Arouca",
+     "played": 10,
+     "s_mod": 0.385,
+     "s": 0.316,
+     "line": 0.0,
+     "s_mkt": 0.125,
+     "e": -0.191
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Alverca",
+     "a": "Casa Pia AC",
+     "played": 10,
+     "s_mod": 0.884,
+     "s": 0.781,
+     "line": -0.5,
+     "s_mkt": 0.686,
+     "e": -0.095
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Sporting CP",
+     "a": "Moreirense",
+     "played": 10,
+     "s_mod": 2.0,
+     "s": 2.175,
+     "line": -2.25,
+     "s_mkt": 2.4,
+     "e": 0.225
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Estrela da Amadora",
+     "a": "Benfica",
+     "played": 10,
+     "s_mod": -1.457,
+     "s": -1.937,
+     "line": 2.0,
+     "s_mkt": -2.14,
+     "e": -0.203
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Nacional",
+     "a": "Académico Viseu",
+     "played": 10,
+     "s_mod": 0.004,
+     "s": -0.25,
+     "line": 0.0,
+     "s_mkt": -0.083,
+     "e": 0.167
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Rio Ave",
+     "a": "Braga",
+     "played": 10,
+     "s_mod": -1.107,
+     "s": -1.11,
+     "line": 1.0,
+     "s_mkt": -1.151,
+     "e": -0.041
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Santa Clara",
+     "a": "Gil Vicente",
+     "played": 10,
+     "s_mod": 0.155,
+     "s": 0.18,
+     "line": -0.25,
+     "s_mkt": 0.212,
+     "e": 0.032
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Vitória de Guimarães",
+     "a": "FC Porto",
+     "played": 10,
+     "s_mod": -0.658,
+     "s": -0.981,
+     "line": 1.0,
+     "s_mkt": -1.243,
+     "e": -0.262
+    },
+    {
+     "date": "2026-11-27",
+     "h": "Marítimo",
+     "a": "Nacional",
+     "played": 10,
+     "s_mod": 0.312,
+     "s": 0.371,
+     "line": -0.25,
+     "s_mkt": 0.425,
+     "e": 0.053
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Académico Viseu",
+     "a": "Alverca",
+     "played": 11,
+     "s_mod": 0.054,
+     "s": 0.109,
+     "line": 0.0,
+     "s_mkt": -0.021,
+     "e": -0.13
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Arouca",
+     "a": "Rio Ave",
+     "played": 11,
+     "s_mod": 0.803,
+     "s": 0.833,
+     "line": -0.75,
+     "s_mkt": 0.956,
+     "e": 0.123
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Moreirense",
+     "a": "Santa Clara",
+     "played": 11,
+     "s_mod": -0.297,
+     "s": -0.164,
+     "line": 0.0,
+     "s_mkt": -0.0,
+     "e": 0.164
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Vitória de Guimarães",
+     "a": "Estrela da Amadora",
+     "played": 11,
+     "s_mod": 0.802,
+     "s": 0.817,
+     "line": -0.5,
+     "s_mkt": 0.548,
+     "e": -0.269
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Gil Vicente",
+     "a": "Estoril",
+     "played": 10,
+     "s_mod": 0.984,
+     "s": 0.659,
+     "line": -0.75,
+     "s_mkt": 0.772,
+     "e": 0.113
+    },
+    {
+     "date": "2026-11-29",
+     "h": "FC Porto",
+     "a": "Sporting CP",
+     "played": 11,
+     "s_mod": 0.438,
+     "s": 0.659,
+     "line": -0.5,
+     "s_mkt": 0.605,
+     "e": -0.054
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Casa Pia AC",
+     "a": "Braga",
+     "played": 11,
+     "s_mod": -0.942,
+     "s": -1.042,
+     "line": 1.0,
+     "s_mkt": -1.259,
+     "e": -0.217
+    },
+    {
+     "date": "2026-11-30",
+     "h": "Benfica",
+     "a": "Famalicão",
+     "played": 11,
+     "s_mod": 1.453,
+     "s": 1.962,
+     "line": -2.0,
+     "s_mkt": 2.247,
+     "e": 0.286
+    },
+    {
+     "date": "2026-12-04",
+     "h": "Sporting CP",
+     "a": "Marítimo",
+     "played": 11,
+     "s_mod": 1.913,
+     "s": 2.239,
+     "line": -2.0,
+     "s_mkt": 2.137,
+     "e": -0.102
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Braga",
+     "a": "Arouca",
+     "played": 12,
+     "s_mod": 0.913,
+     "s": 0.929,
+     "line": -1.0,
+     "s_mkt": 1.171,
+     "e": 0.242
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Nacional",
+     "a": "Benfica",
+     "played": 12,
+     "s_mod": -1.654,
+     "s": -2.457,
+     "line": 2.25,
+     "s_mkt": -2.421,
+     "e": 0.035
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Santa Clara",
+     "a": "FC Porto",
+     "played": 12,
+     "s_mod": -0.639,
+     "s": -1.308,
+     "line": 1.0,
+     "s_mkt": -1.208,
+     "e": 0.1
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Estrela da Amadora",
+     "a": "Gil Vicente",
+     "played": 12,
+     "s_mod": -0.339,
+     "s": -0.087,
+     "line": 0.25,
+     "s_mkt": -0.302,
+     "e": -0.215
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Estoril",
+     "a": "Vitória de Guimarães",
+     "played": 11,
+     "s_mod": -0.501,
+     "s": -0.365,
+     "line": 0.0,
+     "s_mkt": -0.128,
+     "e": 0.237
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Famalicão",
+     "a": "Académico Viseu",
+     "played": 12,
+     "s_mod": 0.465,
+     "s": 0.465,
+     "line": -0.25,
+     "s_mkt": 0.319,
+     "e": -0.146
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Rio Ave",
+     "a": "Casa Pia AC",
+     "played": 12,
+     "s_mod": 0.141,
+     "s": 0.241,
+     "line": 0.0,
+     "s_mkt": 0.08,
+     "e": -0.162
+    },
+    {
+     "date": "2026-12-07",
+     "h": "Alverca",
+     "a": "Moreirense",
+     "played": 12,
+     "s_mod": 0.62,
+     "s": 0.63,
+     "line": -0.5,
+     "s_mkt": 0.625,
+     "e": -0.005
+    }
+   ]
+  },
+  "Eredivisie": {
+   "teams": {
+    "10229": {
+     "name": "AZ Alkmaar",
+     "o": 0.2638,
+     "n": 9
+    },
+    "8593": {
+     "name": "Ajax",
+     "o": 0.2328,
+     "n": 9
+    },
+    "6433": {
+     "name": "Go Ahead Eagles",
+     "o": 0.2321,
+     "n": 9
+    },
+    "8640": {
+     "name": "PSV Eindhoven",
+     "o": 0.2014,
+     "n": 9
+    },
+    "10235": {
+     "name": "Feyenoord",
+     "o": 0.1044,
+     "n": 9
+    },
+    "6413": {
+     "name": "PEC Zwolle",
+     "o": 0.0374,
+     "n": 9
+    },
+    "8611": {
+     "name": "FC Twente",
+     "o": 0.0182,
+     "n": 9
+    },
+    "10218": {
+     "name": "Excelsior",
+     "o": 0.0117,
+     "n": 8
+    },
+    "8464": {
+     "name": "NEC Nijmegen",
+     "o": -0.0032,
+     "n": 9
+    },
+    "7788": {
+     "name": "Cambuur",
+     "o": -0.0043,
+     "n": 9
+    },
+    "10228": {
+     "name": "SC Heerenveen",
+     "o": -0.0053,
+     "n": 9
+    },
+    "10217": {
+     "name": "ADO Den Haag",
+     "o": -0.0492,
+     "n": 8
+    },
+    "8614": {
+     "name": "Sparta Rotterdam",
+     "o": -0.0551,
+     "n": 9
+    },
+    "9908": {
+     "name": "FC Utrecht",
+     "o": -0.0953,
+     "n": 9
+    },
+    "8674": {
+     "name": "FC Groningen",
+     "o": -0.1254,
+     "n": 9
+    },
+    "8525": {
+     "name": "Willem II",
+     "o": -0.1603,
+     "n": 9
+    },
+    "6422": {
+     "name": "Fortuna Sittard",
+     "o": -0.2732,
+     "n": 9
+    },
+    "6414": {
+     "name": "Telstar",
+     "o": -0.3305,
+     "n": 9
+    }
+   },
+   "matches": 134,
+   "learnable": 80,
+   "learned": 80,
+   "log": [
+    {
+     "date": "2026-10-17",
+     "h": "Telstar",
+     "a": "Feyenoord",
+     "played": 8,
+     "s_mod": -1.285,
+     "s": -1.498,
+     "line": 1.5,
+     "s_mkt": -1.664,
+     "e": -0.166
+    },
+    {
+     "date": "2026-10-17",
+     "h": "ADO Den Haag",
+     "a": "PSV Eindhoven",
+     "played": 8,
+     "s_mod": -1.627,
+     "s": -1.696,
+     "line": 1.75,
+     "s_mkt": -1.806,
+     "e": -0.11
+    },
+    {
+     "date": "2026-10-18",
+     "h": "NEC Nijmegen",
+     "a": "Fortuna Sittard",
+     "played": 8,
+     "s_mod": 0.928,
+     "s": 0.748,
+     "line": -0.75,
+     "s_mkt": 0.872,
+     "e": 0.125
+    },
+    {
+     "date": "2026-10-18",
+     "h": "Cambuur",
+     "a": "AZ Alkmaar",
+     "played": 8,
+     "s_mod": -0.804,
+     "s": -1.111,
+     "line": 1.25,
+     "s_mkt": -1.38,
+     "e": -0.268
+    },
+    {
+     "date": "2026-10-18",
+     "h": "FC Groningen",
+     "a": "Ajax",
+     "played": 8,
+     "s_mod": -0.319,
+     "s": -0.657,
+     "line": 0.5,
+     "s_mkt": -0.521,
+     "e": 0.136
+    },
+    {
+     "date": "2026-10-18",
+     "h": "FC Twente",
+     "a": "FC Utrecht",
+     "played": 8,
+     "s_mod": 1.407,
+     "s": 1.415,
+     "line": -1.5,
+     "s_mkt": 1.568,
+     "e": 0.153
+    },
+    {
+     "date": "2026-10-18",
+     "h": "PEC Zwolle",
+     "a": "Go Ahead Eagles",
+     "played": 8,
+     "s_mod": -0.387,
+     "s": -0.494,
+     "line": 0.5,
+     "s_mkt": -0.642,
+     "e": -0.147
+    },
+    {
+     "date": "2026-10-23",
+     "h": "Go Ahead Eagles",
+     "a": "Telstar",
+     "played": 9,
+     "s_mod": 0.499,
+     "s": 0.939,
+     "line": -1.0,
+     "s_mkt": 1.123,
+     "e": 0.184
+    },
+    {
+     "date": "2026-10-24",
+     "h": "ADO Den Haag",
+     "a": "SC Heerenveen",
+     "played": 9,
+     "s_mod": -0.5,
+     "s": -0.464,
+     "line": 0.25,
+     "s_mkt": -0.435,
+     "e": 0.03
+    },
+    {
+     "date": "2026-10-24",
+     "h": "FC Utrecht",
+     "a": "PEC Zwolle",
+     "played": 9,
+     "s_mod": 1.163,
+     "s": 1.006,
+     "line": -1.0,
+     "s_mkt": 1.035,
+     "e": 0.029
+    },
+    {
+     "date": "2026-10-24",
+     "h": "Willem II",
+     "a": "Cambuur",
+     "played": 9,
+     "s_mod": 0.077,
+     "s": 0.174,
+     "line": 0.0,
+     "s_mkt": 0.024,
+     "e": -0.15
+    },
+    {
+     "date": "2026-10-25",
+     "h": "NEC Nijmegen",
+     "a": "FC Groningen",
+     "played": 9,
+     "s_mod": 0.484,
+     "s": 0.305,
+     "line": -0.5,
+     "s_mkt": 0.552,
+     "e": 0.247
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Sparta Rotterdam",
+     "a": "Ajax",
+     "played": 9,
+     "s_mod": -0.851,
+     "s": -1.098,
+     "line": 1.25,
+     "s_mkt": -1.235,
+     "e": -0.137
+    },
+    {
+     "date": "2026-10-25",
+     "h": "Fortuna Sittard",
+     "a": "Excelsior",
+     "played": 9,
+     "s_mod": 0.273,
+     "s": 0.431,
+     "line": 0.0,
+     "s_mkt": -0.051,
+     "e": -0.483
+    },
+    {
+     "date": "2026-10-25",
+     "h": "AZ Alkmaar",
+     "a": "FC Twente",
+     "played": 9,
+     "s_mod": -0.056,
+     "s": 0.147,
+     "line": -0.25,
+     "s_mkt": 0.19,
+     "e": 0.043
+    },
+    {
+     "date": "2026-10-25",
+     "h": "PSV Eindhoven",
+     "a": "Feyenoord",
+     "played": 9,
+     "s_mod": 0.334,
+     "s": 0.382,
+     "line": -0.25,
+     "s_mkt": 0.409,
+     "e": 0.027
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Ajax",
+     "a": "AZ Alkmaar",
+     "played": 10,
+     "s_mod": 0.779,
+     "s": 0.827,
+     "line": -0.5,
+     "s_mkt": 0.699,
+     "e": -0.128
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Feyenoord",
+     "a": "Fortuna Sittard",
+     "played": 10,
+     "s_mod": 1.988,
+     "s": 2.315,
+     "line": -2.25,
+     "s_mkt": 2.461,
+     "e": 0.145
+    },
+    {
+     "date": "2026-10-31",
+     "h": "Cambuur",
+     "a": "Go Ahead Eagles",
+     "played": 10,
+     "s_mod": 0.262,
+     "s": -0.238,
+     "line": 0.0,
+     "s_mkt": 0.079,
+     "e": 0.317
+    },
+    {
+     "date": "2026-10-31",
+     "h": "SC Heerenveen",
+     "a": "NEC Nijmegen",
+     "played": 10,
+     "s_mod": 0.318,
+     "s": 0.469,
+     "line": -0.25,
+     "s_mkt": 0.287,
+     "e": -0.182
+    },
+    {
+     "date": "2026-10-31",
+     "h": "PSV Eindhoven",
+     "a": "Willem II",
+     "played": 10,
+     "s_mod": 2.987,
+     "s": 3.33,
+     "line": -3.0,
+     "s_mkt": 3.213,
+     "e": -0.117
+    },
+    {
+     "date": "2026-11-01",
+     "h": "FC Groningen",
+     "a": "Sparta Rotterdam",
+     "played": 10,
+     "s_mod": 0.896,
+     "s": 0.846,
+     "line": -0.75,
+     "s_mkt": 0.859,
+     "e": 0.014
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Telstar",
+     "a": "FC Utrecht",
+     "played": 10,
+     "s_mod": 0.027,
+     "s": -0.128,
+     "line": 0.5,
+     "s_mkt": -0.502,
+     "e": -0.374
+    },
+    {
+     "date": "2026-11-01",
+     "h": "PEC Zwolle",
+     "a": "ADO Den Haag",
+     "played": 10,
+     "s_mod": 0.06,
+     "s": 0.084,
+     "line": -0.25,
+     "s_mkt": 0.17,
+     "e": 0.086
+    },
+    {
+     "date": "2026-11-01",
+     "h": "Excelsior",
+     "a": "FC Twente",
+     "played": 10,
+     "s_mod": -0.897,
+     "s": -1.028,
+     "line": 1.25,
+     "s_mkt": -1.264,
+     "e": -0.236
+    },
+    {
+     "date": "2026-11-06",
+     "h": "Willem II",
+     "a": "PEC Zwolle",
+     "played": 11,
+     "s_mod": 0.047,
+     "s": -0.188,
+     "line": 0.0,
+     "s_mkt": -0.137,
+     "e": 0.051
+    },
+    {
+     "date": "2026-11-07",
+     "h": "ADO Den Haag",
+     "a": "Sparta Rotterdam",
+     "played": 11,
+     "s_mod": 0.057,
+     "s": 0.134,
+     "line": 0.0,
+     "s_mkt": -0.041,
+     "e": -0.175
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Excelsior",
+     "a": "Go Ahead Eagles",
+     "played": 11,
+     "s_mod": 0.112,
+     "s": -0.309,
+     "line": 0.0,
+     "s_mkt": 0.08,
+     "e": 0.389
+    },
+    {
+     "date": "2026-11-07",
+     "h": "Fortuna Sittard",
+     "a": "Telstar",
+     "played": 11,
+     "s_mod": 0.268,
+     "s": 0.333,
+     "line": -0.25,
+     "s_mkt": 0.449,
+     "e": 0.116
+    },
+    {
+     "date": "2026-11-08",
+     "h": "FC Utrecht",
+     "a": "NEC Nijmegen",
+     "played": 11,
+     "s_mod": -0.004,
+     "s": 0.127,
+     "line": 0.0,
+     "s_mkt": -0.088,
+     "e": -0.215
+    },
+    {
+     "date": "2026-11-08",
+     "h": "Cambuur",
+     "a": "PSV Eindhoven",
+     "played": 11,
+     "s_mod": -1.225,
+     "s": -1.482,
+     "line": 1.25,
+     "s_mkt": -1.471,
+     "e": 0.01
+    },
+    {
+     "date": "2026-11-08",
+     "h": "SC Heerenveen",
+     "a": "Feyenoord",
+     "played": 11,
+     "s_mod": -0.544,
+     "s": -0.738,
+     "line": 0.75,
+     "s_mkt": -0.892,
+     "e": -0.154
+    },
+    {
+     "date": "2026-11-08",
+     "h": "AZ Alkmaar",
+     "a": "FC Groningen",
+     "played": 11,
+     "s_mod": 0.787,
+     "s": 1.134,
+     "line": -1.25,
+     "s_mkt": 1.283,
+     "e": 0.148
+    },
+    {
+     "date": "2026-11-08",
+     "h": "FC Twente",
+     "a": "Ajax",
+     "played": 11,
+     "s_mod": 0.739,
+     "s": 0.558,
+     "line": -0.75,
+     "s_mkt": 0.764,
+     "e": 0.207
+    },
+    {
+     "date": "2026-11-21",
+     "h": "NEC Nijmegen",
+     "a": "PSV Eindhoven",
+     "played": 12,
+     "s_mod": -0.626,
+     "s": -0.82,
+     "line": 0.75,
+     "s_mkt": -0.941,
+     "e": -0.121
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Feyenoord",
+     "a": "Excelsior",
+     "played": 12,
+     "s_mod": 2.103,
+     "s": 2.384,
+     "line": -1.75,
+     "s_mkt": 1.877,
+     "e": -0.507
+    },
+    {
+     "date": "2026-11-21",
+     "h": "Telstar",
+     "a": "PEC Zwolle",
+     "played": 12,
+     "s_mod": 0.789,
+     "s": 0.36,
+     "line": -0.5,
+     "s_mkt": 0.454,
+     "e": 0.093
+    },
+    {
+     "date": "2026-11-21",
+     "h": "FC Groningen",
+     "a": "SC Heerenveen",
+     "played": 12,
+     "s_mod": 0.172,
+     "s": 0.127,
+     "line": 0.0,
+     "s_mkt": -0.124,
+     "e": -0.252
+    },
+    {
+     "date": "2026-11-21",
+     "h": "FC Utrecht",
+     "a": "Cambuur",
+     "played": 12,
+     "s_mod": 0.623,
+     "s": 0.704,
+     "line": -0.5,
+     "s_mkt": 0.525,
+     "e": -0.179
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Ajax",
+     "a": "ADO Den Haag",
+     "played": 12,
+     "s_mod": 1.766,
+     "s": 1.968,
+     "line": -2.0,
+     "s_mkt": 2.048,
+     "e": 0.079
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Go Ahead Eagles",
+     "a": "Fortuna Sittard",
+     "played": 12,
+     "s_mod": 0.386,
+     "s": 0.741,
+     "line": -0.75,
+     "s_mkt": 0.907,
+     "e": 0.166
+    },
+    {
+     "date": "2026-11-22",
+     "h": "Sparta Rotterdam",
+     "a": "AZ Alkmaar",
+     "played": 12,
+     "s_mod": -0.499,
+     "s": -0.796,
+     "line": 0.75,
+     "s_mkt": -0.878,
+     "e": -0.082
+    },
+    {
+     "date": "2026-11-22",
+     "h": "FC Twente",
+     "a": "Willem II",
+     "played": 12,
+     "s_mod": 2.882,
+     "s": 3.118,
+     "line": -3.0,
+     "s_mkt": 3.109,
+     "e": -0.009
+    },
+    {
+     "date": "2026-11-27",
+     "h": "FC Groningen",
+     "a": "Willem II",
+     "played": 13,
+     "s_mod": 1.726,
+     "s": 1.659,
+     "line": -1.75,
+     "s_mkt": 1.757,
+     "e": 0.099
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Excelsior",
+     "a": "Telstar",
+     "played": 13,
+     "s_mod": 0.142,
+     "s": 0.497,
+     "line": -0.25,
+     "s_mkt": 0.397,
+     "e": -0.1
+    },
+    {
+     "date": "2026-11-28",
+     "h": "Cambuur",
+     "a": "Sparta Rotterdam",
+     "played": 13,
+     "s_mod": 0.567,
+     "s": 0.527,
+     "line": -0.5,
+     "s_mkt": 0.689,
+     "e": 0.162
+    },
+    {
+     "date": "2026-11-28",
+     "h": "PSV Eindhoven",
+     "a": "Go Ahead Eagles",
+     "played": 13,
+     "s_mod": 2.446,
+     "s": 2.445,
+     "line": -2.25,
+     "s_mkt": 2.279,
+     "e": -0.165
+    },
+    {
+     "date": "2026-11-29",
+     "h": "PEC Zwolle",
+     "a": "AZ Alkmaar",
+     "played": 13,
+     "s_mod": -0.879,
+     "s": -1.132,
+     "line": 1.0,
+     "s_mkt": -1.183,
+     "e": -0.05
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Fortuna Sittard",
+     "a": "SC Heerenveen",
+     "played": 13,
+     "s_mod": -0.323,
+     "s": -0.566,
+     "line": 0.5,
+     "s_mkt": -0.675,
+     "e": -0.109
+    },
+    {
+     "date": "2026-11-29",
+     "h": "Feyenoord",
+     "a": "Ajax",
+     "played": 13,
+     "s_mod": 0.478,
+     "s": 0.331,
+     "line": -0.25,
+     "s_mkt": 0.428,
+     "e": 0.097
+    },
+    {
+     "date": "2026-11-29",
+     "h": "NEC Nijmegen",
+     "a": "FC Twente",
+     "played": 13,
+     "s_mod": -0.69,
+     "s": -0.879,
+     "line": 0.5,
+     "s_mkt": -0.558,
+     "e": 0.321
+    },
+    {
+     "date": "2026-11-29",
+     "h": "ADO Den Haag",
+     "a": "FC Utrecht",
+     "played": 13,
+     "s_mod": -0.079,
+     "s": -0.041,
+     "line": 0.0,
+     "s_mkt": -0.116,
+     "e": -0.075
+    },
+    {
+     "date": "2026-12-04",
+     "h": "Telstar",
+     "a": "FC Groningen",
+     "played": 14,
+     "s_mod": -0.119,
+     "s": -0.249,
+     "line": 0.25,
+     "s_mkt": -0.399,
+     "e": -0.149
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Willem II",
+     "a": "Feyenoord",
+     "played": 14,
+     "s_mod": -1.848,
+     "s": -2.082,
+     "line": 2.0,
+     "s_mkt": -2.144,
+     "e": -0.062
+    },
+    {
+     "date": "2026-12-05",
+     "h": "AZ Alkmaar",
+     "a": "PSV Eindhoven",
+     "played": 14,
+     "s_mod": -0.255,
+     "s": -0.06,
+     "line": 0.25,
+     "s_mkt": -0.325,
+     "e": -0.264
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Fortuna Sittard",
+     "a": "PEC Zwolle",
+     "played": 14,
+     "s_mod": 0.547,
+     "s": 0.209,
+     "line": -0.25,
+     "s_mkt": 0.264,
+     "e": 0.056
+    },
+    {
+     "date": "2026-12-05",
+     "h": "Sparta Rotterdam",
+     "a": "NEC Nijmegen",
+     "played": 14,
+     "s_mod": -0.189,
+     "s": -0.253,
+     "line": 0.25,
+     "s_mkt": -0.229,
+     "e": 0.023
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Ajax",
+     "a": "FC Utrecht",
+     "played": 14,
+     "s_mod": 1.447,
+     "s": 1.684,
+     "line": -1.75,
+     "s_mkt": 1.866,
+     "e": 0.182
+    },
+    {
+     "date": "2026-12-06",
+     "h": "SC Heerenveen",
+     "a": "Cambuur",
+     "played": 14,
+     "s_mod": 1.022,
+     "s": 1.052,
+     "line": -1.0,
+     "s_mkt": 0.99,
+     "e": -0.062
+    },
+    {
+     "date": "2026-12-06",
+     "h": "Go Ahead Eagles",
+     "a": "FC Twente",
+     "played": 14,
+     "s_mod": -1.301,
+     "s": -1.113,
+     "line": 1.0,
+     "s_mkt": -1.061,
+     "e": 0.051
+    }
+   ]
+  }
+ }
+}
