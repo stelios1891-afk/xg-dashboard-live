@@ -1,0 +1,32 @@
+{
+ "t": "2026-12-18T00:14+00:00",
+ "games": [
+  {
+   "away": "Portland",
+   "home": "Indiana",
+   "refs": [
+    "Brian Forte",
+    "Andy Nagy",
+    "Brett Nansel"
+   ]
+  },
+  {
+   "away": "Dallas",
+   "home": "Philadelphia",
+   "refs": [
+    "Sean Wright",
+    "Eric Lewis",
+    "Tyler Ricks"
+   ]
+  },
+  {
+   "away": "Atlanta",
+   "home": "Denver",
+   "refs": [
+    "Marc Davis",
+    "Brent Barnaky",
+    "Brent Haskill"
+   ]
+  }
+ ]
+}
