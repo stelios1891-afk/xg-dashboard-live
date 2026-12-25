@@ -1,0 +1,81 @@
+{
+ "NBA|pin1641438276|hcap|1": {
+  "odds": 1.877,
+  "edge": 0.0938,
+  "when": "2026-12-25T19:40",
+  "first_seen": "2026-12-24T03:48+00:00",
+  "hcap": -6.0
+ },
+ "NBA|pin1641438276|total|Under": {
+  "odds": 1.943,
+  "edge": 0.0916,
+  "when": "2026-12-25T19:40",
+  "first_seen": "2026-12-24T03:48+00:00",
+  "hcap": 226.5
+ },
+ "NBA|pin1641429359|total|Under": {
+  "odds": 1.926,
+  "edge": 0.0989,
+  "when": "2026-12-25T17:10",
+  "first_seen": "2026-12-24T03:54+00:00",
+  "hcap": 214.5
+ },
+ "STATUS|pin1641438276|hcap|1": {
+  "active": true,
+  "when": "2026-12-25T19:40"
+ },
+ "STATUS|pin1641438276|total|Under": {
+  "active": true,
+  "when": "2026-12-25T19:40"
+ },
+ "STATUS|pin1641429359|total|Under": {
+  "active": false,
+  "when": "2026-12-25T17:10",
+  "at": "2026-12-24T16:50+00:00"
+ },
+ "NBA|pin1641448417|total|Under": {
+  "odds": 1.935,
+  "edge": 0.0829,
+  "when": "2026-12-26T01:10",
+  "first_seen": "2026-12-24T04:41+00:00",
+  "hcap": 225.5
+ },
+ "STATUS|pin1641448417|total|Under": {
+  "active": false,
+  "when": "2026-12-26T01:10",
+  "at": "2026-12-24T05:47+00:00"
+ },
+ "NBA|pin1641442244|hcap|1": {
+  "odds": 1.909,
+  "edge": 0.3215,
+  "when": "2026-12-25T22:10",
+  "first_seen": "2026-12-24T11:49+00:00",
+  "hcap": -3.5
+ },
+ "NBA|pin1641448432|total|Under": {
+  "odds": 1.98,
+  "edge": 0.2024,
+  "when": "2026-12-26T03:40",
+  "first_seen": "2026-12-24T11:49+00:00",
+  "hcap": 233.5
+ },
+ "STATUS|pin1641442244|hcap|1": {
+  "active": true,
+  "when": "2026-12-25T22:10"
+ },
+ "STATUS|pin1641448432|total|Under": {
+  "active": true,
+  "when": "2026-12-26T03:40"
+ },
+ "NBA|pin1641448417|hcap|-1": {
+  "odds": 1.952,
+  "edge": 0.1471,
+  "when": "2026-12-26T01:10",
+  "first_seen": "2026-12-24T23:07+00:00",
+  "hcap": 5.5
+ },
+ "STATUS|pin1641448417|hcap|-1": {
+  "active": true,
+  "when": "2026-12-26T01:10"
+ }
+}
